@@ -24,9 +24,10 @@
   --color-on-caution: #1A2125;
 
   /* Typography Tokens */
-  --font-serif: "Newsreader", "Noto Sans Devanagari", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  --font-devanagari: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: "Newsreader", "Tiro Devanagari Hindi", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Hind", system-ui, -apple-system, sans-serif;
+  --font-devanagari-serif: "Tiro Devanagari Hindi", Georgia, serif;
+  --font-devanagari: "Hind", "Plus Jakarta Sans", system-ui, sans-serif;
 
   /* Elevation Tokens */
   --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 8px 24px -12px rgba(0, 0, 0, 0.45);
@@ -56,11 +57,17 @@
   html[data-lang="hi"] body {
     font-family: var(--font-devanagari);
     line-height: 1.72;
+    letter-spacing: 0.005em;
   }
 
+  html[data-lang="hi"] h1,
+  html[data-lang="hi"] h2,
+  html[data-lang="hi"] h3,
+  html[data-lang="hi"] .editorial-heading,
   html[data-lang="hi"] .font-serif {
-    font-family: var(--font-devanagari);
-    letter-spacing: -0.005em;
+    font-family: var(--font-devanagari-serif);
+    font-weight: 400;
+    letter-spacing: 0;
     line-height: 1.32;
   }
 

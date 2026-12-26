@@ -26,9 +26,10 @@ colors:
   caution_line: "#E6644B"
   on_caution: "#1A2125"
 typography:
-  display: "\"Newsreader\", \"Noto Sans Devanagari\", Georgia, serif"
-  body: "\"Plus Jakarta Sans\", system-ui, -apple-system, sans-serif"
-  devanagari: "\"Noto Sans Devanagari\", \"Plus Jakarta Sans\", system-ui, sans-serif"
+  display: "\"Newsreader\", \"Tiro Devanagari Hindi\", Georgia, serif"
+  body: "\"Plus Jakarta Sans\", \"Hind\", system-ui, -apple-system, sans-serif"
+  devanagari_display: "\"Tiro Devanagari Hindi\", Georgia, serif"
+  devanagari: "\"Hind\", \"Plus Jakarta Sans\", system-ui, sans-serif"
   body_size: "16px"
   line_height: 1.6
   devanagari_line_height: 1.72
@@ -45,5 +46,5 @@ shadows:
 
 ## Visual Direction
 - **Palette:** Deep Charcoal canvas (`#222B30` / `#1A2125`), Slate surface (`#2B363C`), warm off-white ink (`#F7F4F2`), Soft Coral primary accent (`#F68B75` with dark `#1A2125` text on buttons for WCAG AA+ contrast), and Vibrant Coral (`#E6644B`) borders/highlights.
-- **Typography:** Authoritative serif headlines (`Newsreader`, tight tracking `-0.02em`) paired with crisp sans-serif UI (`Plus Jakarta Sans`, `tabular-nums` for dates, counts, and Helpline `15100`). Auto-switches to `Noto Sans Devanagari` when `हिंदी` is active.
+- **Typography:** Authoritative serif headlines (`Newsreader`, tight tracking `-0.02em`) paired with crisp sans-serif UI (`Plus Jakarta Sans`, `tabular-nums` for dates, counts, and Helpline `15100`). Auto-switches to **`Tiro Devanagari Hindi`** (editorial serif headings) + **`Hind`** (clean humanist UI/body) when `हिंदी` is active.
 - **Print Safety:** Dedicated `@media print` rules override the dark screen palette back to crisp dark text on white paper for the intake summary sheet.
