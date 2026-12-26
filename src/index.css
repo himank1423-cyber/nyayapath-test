@@ -54,23 +54,6 @@
     overflow-x: clip;
   }
 
-  html[data-lang="hi"] body {
-    font-family: var(--font-devanagari);
-    line-height: 1.72;
-    letter-spacing: 0.005em;
-  }
-
-  html[data-lang="hi"] h1,
-  html[data-lang="hi"] h2,
-  html[data-lang="hi"] h3,
-  html[data-lang="hi"] .editorial-heading,
-  html[data-lang="hi"] .font-serif {
-    font-family: var(--font-devanagari-serif);
-    font-weight: 400;
-    letter-spacing: 0;
-    line-height: 1.32;
-  }
-
   body {
     margin: 0;
     min-height: 100vh;
@@ -93,6 +76,35 @@
   button, a, select, input, textarea {
     font-family: inherit;
   }
+}
+
+/* Unlayered Hindi overrides so Devanagari matras never overlap tight Tailwind leading-* utilities */
+html[data-lang="hi"] body {
+  font-family: var(--font-devanagari);
+  line-height: 1.75;
+  letter-spacing: 0.005em;
+}
+
+html[data-lang="hi"] h1 {
+  font-family: var(--font-devanagari-serif);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.52;
+}
+
+html[data-lang="hi"] h2,
+html[data-lang="hi"] h3,
+html[data-lang="hi"] .editorial-heading,
+html[data-lang="hi"] .font-serif {
+  font-family: var(--font-devanagari-serif);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.46;
+}
+
+html[data-lang="hi"] .leading-tight,
+html[data-lang="hi"] .leading-snug {
+  line-height: 1.52;
 }
 
 .tabular-nums {
