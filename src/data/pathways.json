@@ -1,0 +1,183 @@
+{
+  "situations": [
+    {
+      "id": "family_maintenance",
+      "icon": "Users",
+      "label": { "en": "Family / maintenance", "hi": "पारिवारिक / भरण-पोषण" },
+      "helper": {
+        "en": "Maintenance claims, domestic issues, custody, or family court matters.",
+        "hi": "भरण-पोषण, घरेलू मामले, अभिरक्षा या पारिवारिक न्यायालय से जुड़े विषय।"
+      },
+      "statuteTag": "BNSS 2023 S.144 · Family Courts Act 1984"
+    },
+    {
+      "id": "wages_work",
+      "icon": "Briefcase",
+      "label": { "en": "Wages / work", "hi": "वेतन / कार्यस्थल" },
+      "helper": {
+        "en": "Unpaid salary or wages, deductions, or workplace disputes.",
+        "hi": "बकाया वेतन या मजदूरी, कटौती या कार्यस्थल से जुड़े विवाद।"
+      },
+      "statuteTag": "Code on Wages, 2019 · S.17, S.18, S.45"
+    },
+    {
+      "id": "housing_tenancy",
+      "icon": "Home",
+      "label": { "en": "Housing / tenancy", "hi": "आवास / किरायेदारी" },
+      "helper": {
+        "en": "Rental deposit, lease notices, eviction pressure, or landlord disputes.",
+        "hi": "किराया जमानत राशि, लीज नोटिस या मकान मालिक से जुड़े विवाद।"
+      },
+      "statuteTag": "Transfer of Property Act, 1882 · S.105, S.108, S.111"
+    },
+    {
+      "id": "consumer_civil",
+      "icon": "ShoppingBag",
+      "label": { "en": "Consumer / civil", "hi": "उपभोक्ता / दीवानी" },
+      "helper": {
+        "en": "Defective goods, service deficiency, recovery, or utility complaints.",
+        "hi": "खराब वस्तु, सेवा में कमी, वसूली या जन-उपयोगी सेवा शिकायतें।"
+      },
+      "statuteTag": "Consumer Protection Act, 2019 · S.34–S.38"
+    },
+    {
+      "id": "criminal_custody",
+      "icon": "Shield",
+      "label": { "en": "Criminal / custody", "hi": "आपराधिक / अभिरक्षा" },
+      "helper": {
+        "en": "Bail, arrest, defense counsel, or support for someone in custody.",
+        "hi": "जमानत, गिरफ्तारी, बचाव पक्ष के अधिवक्ता या अभिरक्षा में सहायता।"
+      },
+      "statuteTag": "BNSS 2023 S.341 · LSA Act S.12(g)"
+    },
+    {
+      "id": "other",
+      "icon": "HelpCircle",
+      "label": { "en": "Other / unsure", "hi": "अन्य / निश्चित नहीं" },
+      "helper": {
+        "en": "Not sure which legal bucket fits yet — start with a general intake list.",
+        "hi": "अभी स्पष्ट नहीं है कि मामला किस श्रेणी में है — सामान्य तैयारी सूची से शुरू करें।"
+      },
+      "statuteTag": "LSA Act, 1987 · S.2(c), S.12, S.13"
+    }
+  ],
+  "categories": [
+    {
+      "id": "woman_child",
+      "sectionClause": "S.12(c)",
+      "isPublicCategory": true,
+      "icon": "HeartHandshake",
+      "label": { "en": "Woman or child", "hi": "महिला या बालक" },
+      "helper": {
+        "en": "Listed as a public category under Section 12(c) of the 1987 Act.",
+        "hi": "अधिनियम 1987 की धारा 12(ग) के अंतर्गत सार्वजनिक श्रेणी में सूचीबद्ध।"
+      }
+    },
+    {
+      "id": "sc_st",
+      "sectionClause": "S.12(a)",
+      "isPublicCategory": true,
+      "icon": "BookOpen",
+      "label": { "en": "SC / ST member", "hi": "अनुसूचित जाति / जनजाति सदस्य" },
+      "helper": {
+        "en": "Member of a Scheduled Caste or Scheduled Tribe under Section 12(a).",
+        "hi": "धारा 12(क) के अंतर्गत अनुसूचित जाति या अनुसूचित जनजाति के सदस्य।"
+      }
+    },
+    {
+      "id": "disability",
+      "sectionClause": "S.12(d)",
+      "isPublicCategory": true,
+      "icon": "Accessibility",
+      "label": { "en": "Person with disability", "hi": "दिव्यांग व्यक्ति" },
+      "helper": {
+        "en": "Listed under Section 12(d); confirm current certificate requirements locally.",
+        "hi": "धारा 12(घ) के अंतर्गत सूचीबद्ध; वर्तमान प्रमाण-पत्र आवश्यकताओं की स्थानीय पुष्टि करें।"
+      }
+    },
+    {
+      "id": "industrial_workman",
+      "sectionClause": "S.12(f)",
+      "isPublicCategory": true,
+      "icon": "Wrench",
+      "label": { "en": "Industrial workman", "hi": "औद्योगिक कामगार" },
+      "helper": {
+        "en": "Listed under Section 12(f); authority verifies employment category locally.",
+        "hi": "धारा 12(च) के अंतर्गत सूचीबद्ध; प्राधिकरण स्थानीय रूप से कामगार श्रेणी की पुष्टि करता है।"
+      }
+    },
+    {
+      "id": "in_custody",
+      "sectionClause": "S.12(g)",
+      "isPublicCategory": true,
+      "icon": "Lock",
+      "label": { "en": "Person in custody", "hi": "अभिरक्षा में व्यक्ति" },
+      "helper": {
+        "en": "Including protective homes, juvenile homes, or psychiatric institutions.",
+        "hi": "संरक्षण गृह, किशोर गृह या मानसिक स्वास्थ्य संस्थान में निरुद्ध व्यक्ति सहित।"
+      }
+    },
+    {
+      "id": "disaster_trafficking",
+      "sectionClause": "S.12(b) & (e)",
+      "isPublicCategory": true,
+      "icon": "LifeBuoy",
+      "label": { "en": "Victim of disaster, atrocity, or trafficking", "hi": "आपदा, अत्याचार या मानव तस्करी से पीड़ित" },
+      "helper": {
+        "en": "Covers trafficking/begar (S.12(b)) and mass disaster or caste atrocity (S.12(e)).",
+        "hi": "मानव तस्करी/बेगार (धारा 12(ख)) तथा आपदा या अत्याचार (धारा 12(ङ)) शामिल।"
+      }
+    },
+    {
+      "id": "income_based",
+      "sectionClause": "S.12(h)",
+      "isPublicCategory": false,
+      "icon": "FileText",
+      "label": { "en": "Senior citizen / income-based inquiry", "hi": "वरिष्ठ नागरिक / आय-आधारित जानकारी" },
+      "helper": {
+        "en": "Income thresholds differ by state and court level — ask your DLSA/SLSA.",
+        "hi": "आय सीमा राज्य और न्यायालय के स्तर के अनुसार अलग होती है — स्थानीय कार्यालय में पुष्टि करें।"
+      }
+    },
+    {
+      "id": "prefer_not_say",
+      "sectionClause": "S.12 & S.13",
+      "isPublicCategory": false,
+      "icon": "MinusCircle",
+      "label": { "en": "Prefer not to say / Unsure", "hi": "नहीं बताना चाहते / निश्चित नहीं" },
+      "helper": {
+        "en": "You can still prepare a general checklist and speak directly with an intake desk.",
+        "hi": "आप फिर भी सामान्य तैयारी सूची बना सकते हैं और सहायता डेस्क से सीधे बात कर सकते हैं।"
+      }
+    }
+  ],
+  "incomeOptions": [
+    {
+      "id": "check_state_limit",
+      "icon": "Search",
+      "label": { "en": "Need to check my state’s limit", "hi": "मुझे अपने राज्य की सीमा जाननी है" },
+      "helper": {
+        "en": "Annual income limits are notified separately by each State Government and court level.",
+        "hi": "वार्षिक आय सीमा प्रत्येक राज्य सरकार और न्यायालय स्तर के लिए अलग से अधिसूचित होती है।"
+      }
+    },
+    {
+      "id": "below_threshold_verify",
+      "icon": "ClipboardCheck",
+      "label": { "en": "Below state threshold (needs official verification)", "hi": "संभवतः राज्य सीमा से कम (आधिकारिक पुष्टि आवश्यक)" },
+      "helper": {
+        "en": "Only the Legal Services Authority can verify income documents or affidavits under Section 13(2).",
+        "hi": "धारा 13(2) के तहत आय दस्तावेज या शपथ-पत्र की पुष्टि केवल विधिक सेवा प्राधिकरण करता है।"
+      }
+    },
+    {
+      "id": "above_or_unsure",
+      "icon": "Info",
+      "label": { "en": "Above threshold / unsure", "hi": "सीमा से अधिक / निश्चित नहीं" },
+      "helper": {
+        "en": "Some Section 12 categories do not depend on income. Always confirm locally.",
+        "hi": "धारा 12 की कुछ श्रेणियां आय पर निर्भर नहीं होतीं। हमेशा स्थानीय स्तर पर पुष्टि करें।"
+      }
+    }
+  ]
+}

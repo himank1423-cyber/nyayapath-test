@@ -1,0 +1,180 @@
+{
+  "groups": [
+    {
+      "id": "identity",
+      "title": { "en": "Identity & Address", "hi": "पहचान और पता" }
+    },
+    {
+      "id": "eligibility_proof",
+      "title": { "en": "Income or Category Proof", "hi": "आय या श्रेणी प्रमाण" }
+    },
+    {
+      "id": "case_papers",
+      "title": { "en": "Issue & Case Papers", "hi": "मामले और दस्तावेज़" }
+    },
+    {
+      "id": "questions",
+      "title": { "en": "Questions to Ask the Intake Desk", "hi": "सहायता डेस्क से पूछने योग्य प्रश्न" }
+    }
+  ],
+  "defaultItems": [
+    {
+      "id": "chk-photo-id",
+      "group": "identity",
+      "title": { "en": "Photo identity document (copy)", "hi": "फोटो पहचान पत्र (प्रति)" },
+      "hint": {
+        "en": "Helps the intake desk record applicant details. Ask which ID options are accepted locally.",
+        "hi": "आवेदक का विवरण दर्ज करने में सहायक। स्थानीय स्तर पर मान्य पहचान विकल्पों की पुष्टि करें।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-address-proof",
+      "group": "identity",
+      "title": { "en": "Address proof (copy)", "hi": "पते का प्रमाण (प्रति)" },
+      "hint": {
+        "en": "Helps confirm which district or taluk authority handles your request.",
+        "hi": "यह तय करने में सहायक कि कौन-सा जिला या तालुक प्राधिकरण आपके मामले को देखेगा।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-category-income",
+      "group": "eligibility_proof",
+      "title": { "en": "Category certificate or income affidavit note", "hi": "श्रेणी प्रमाण-पत्र या आय शपथ-पत्र टिप्पणी" },
+      "hint": {
+        "en": "Under LSA Act S.13(2), an income affidavit may be accepted unless questioned. Ask the desk what applies to your category.",
+        "hi": "अधिनियम की धारा 13(2) के अनुसार आय शपथ-पत्र स्वीकार किया जा सकता है। अपनी श्रेणी हेतु आवश्यक प्रमाण डेस्क से पूछें।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-dispute-summary",
+      "group": "case_papers",
+      "title": { "en": "Brief written summary of the issue & key dates", "hi": "समस्या और प्रमुख तिथियों का संक्षिप्त विवरण" },
+      "hint": {
+        "en": "A short timeline in your own words helps the intake officer understand what happened first.",
+        "hi": "अपने शब्दों में एक संक्षिप्त क्रम लिखने से डेस्क अधिकारी को स्थिति समझने में आसानी होती है।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-prior-notices",
+      "group": "case_papers",
+      "title": { "en": "Prior notices, receipts, messages, or case number (if any)", "hi": "पूर्व नोटिस, रसीद, संदेश या केस संख्या (यदि हो)" },
+      "hint": {
+        "en": "Bring copies only if available. Missing papers should not stop you from making a first inquiry.",
+        "hi": "केवल उपलब्ध होने पर प्रतियां साथ लाएं। दस्तावेज कम होने पर भी पहली पूछताछ की जा सकती है।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-ask-pathway",
+      "group": "questions",
+      "title": { "en": "Ask: Which Section 12 category or state income rule applies here?", "hi": "पूछें: यहां धारा 12 की कौन-सी श्रेणी या राज्य आय नियम लागू होता है?" },
+      "hint": {
+        "en": "Only the official Legal Services Authority determines entitlement under Section 13(1).",
+        "hi": "धारा 13(1) के तहत पात्रता का अंतिम निर्णय केवल आधिकारिक प्राधिकरण करता है।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-ask-next-steps",
+      "group": "questions",
+      "title": { "en": "Ask: Is pre-litigation mediation or Lok Adalat relevant?", "hi": "पूछें: क्या प्री-लिटिगेशन मध्यस्थता या लोक अदालत उपयुक्त है?" },
+      "hint": {
+        "en": "Many civil, family, or utility disputes can be discussed via Lok Adalat (LSA Act S.19).",
+        "hi": "कई दीवानी, पारिवारिक या जन-उपयोगी विवाद लोक अदालत (धारा 19) में सुलझाए जा सकते हैं।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    {
+      "id": "chk-ask-receipt",
+      "group": "questions",
+      "title": { "en": "Ask: How will I get an application acknowledgement or follow-up date?", "hi": "पूछें: मुझे आवेदन पावती या अगली तारीख की जानकारी कैसे मिलेगी?" },
+      "hint": {
+        "en": "Keep a written note of the reference number and follow-up instructions you receive at the desk.",
+        "hi": "डेस्क से मिली संदर्भ संख्या और अगली प्रक्रिया को कहीं सुरक्षित लिख लें।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    }
+  ],
+  "situationExtras": {
+    "family_maintenance": {
+      "id": "chk-family-details",
+      "group": "case_papers",
+      "title": { "en": "Marriage / family details or prior order (if available)", "hi": "विवाह / पारिवारिक विवरण या पूर्व आदेश (यदि उपलब्ध हो)" },
+      "hint": {
+        "en": "Helpful background for maintenance or family court inquiries (BNSS S.144 / Family Courts Act).",
+        "hi": "भरण-पोषण या पारिवारिक न्यायालय पूछताछ के लिए उपयोगी पृष्ठभूमि (BNSS धारा 144)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    "wages_work": {
+      "id": "chk-wage-proof",
+      "group": "case_papers",
+      "title": { "en": "Pay slips, bank entries, work messages, or employer details", "hi": "वेतन पर्ची, बैंक प्रविष्टि, संदेश या नियोक्ता विवरण" },
+      "hint": {
+        "en": "Useful context for unpaid wage inquiries (Code on Wages, 2019 S.17 / S.45).",
+        "hi": "बकाया वेतन संबंधी पूछताछ के लिए उपयोगी (वेतन संहिता, 2019 धारा 17 / 45)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    "housing_tenancy": {
+      "id": "chk-tenancy-proof",
+      "group": "case_papers",
+      "title": { "en": "Rent agreement, deposit receipt, or landlord details (if available)", "hi": "किरायानामा, जमानत रसीद या मकान मालिक विवरण (यदि उपलब्ध हो)" },
+      "hint": {
+        "en": "Helps organize tenancy or deposit discussions (Transfer of Property Act, 1882 S.108).",
+        "hi": "किरायेदारी या जमानत राशि चर्चा के लिए सहायक (संपत्ति अंतरण अधिनियम, 1882 धारा 108)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    "consumer_civil": {
+      "id": "chk-consumer-bill",
+      "group": "case_papers",
+      "title": { "en": "Bills, warranty card, or written complaint copies", "hi": "बिल, वारंटी कार्ड या लिखित शिकायत की प्रतियां" },
+      "hint": {
+        "en": "Supports review of consumer or service complaints (Consumer Protection Act, 2019 S.35).",
+        "hi": "उपभोक्ता या सेवा शिकायत की समीक्षा में सहायक (उपभोक्ता संरक्षण अधिनियम, 2019 धारा 35)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    "criminal_custody": {
+      "id": "chk-custody-details",
+      "group": "case_papers",
+      "title": { "en": "FIR / remand paper / court date or facility name (if known)", "hi": "एफआईआर / रिमांड पत्र / न्यायालय तिथि या संस्थान का नाम (यदि ज्ञात हो)" },
+      "hint": {
+        "en": "Even basic details help an authority locate the matter quickly (BNSS S.341 / LSA Act S.12(g)).",
+        "hi": "सामान्य विवरण भी प्राधिकरण को मामले तक जल्दी पहुंचने में मदद करते हैं (BNSS धारा 341)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    }
+  }
+}

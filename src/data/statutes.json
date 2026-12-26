@@ -1,0 +1,157 @@
+{
+  "source": {
+    "name": "GSMS-B / Indian Legal Knowledge Base v3.0",
+    "url": "https://github.com/GSMS-B/indian-legal-knowledge-base-json",
+    "license": "CC BY 4.0",
+    "origin": "Gazette of India & India Code (indiacode.nic.in)",
+    "primaryAct": "Legal Services Authorities Act, 1987 (Act No. 39 of 1987)",
+    "corpusCoverage": "38/38 sections (100.0%) in source corpus"
+  },
+  "constitution": {
+    "article": "Article 39A",
+    "part": "Part IV — Directive Principles of State Policy",
+    "title": "Equal justice and free legal aid",
+    "titleHi": "समान न्याय और निःशुल्क विधिक सहायता",
+    "text": "The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities."
+  },
+  "lsaSections": {
+    "2": {
+      "section": "2",
+      "chapter": "I",
+      "chapterTitle": "Preliminary",
+      "title": "Definitions",
+      "excerpt": "2. Definitions.— In this Act, unless the context otherwise requires,— 3[( a) “case” includes a suit or any proceeding before a court; (aa) “Central Authority” means the National Legal Services Authority constituted under section 3; (aaa) “court” means a civil, criminal or revenue court and includes any tribunal or any other authority constituted under any law for the time being in force, to exercise judicial or quasi-judicial functions;] (b) “District Authority” means a District Legal Servi ces Authority constituted under section 9; 4[(bb) “High Court Legal Services Committee” means a Hig h Court Legal Services Committee constituted under section 8A;] (c) “legal service” includes the rendering of any ser vice in the conduct of any case or other legal proceeding before any court or other authority or tribunal and the giving of advice on any legal matter; (d)“Lok Adalat” means a Lok Adalat organised under Ch apter VI; (e) “notification” means a notification published in the Official Gazette; (f) “prescribed” means prescribed by rules made under this Act; 3[( ff ) “regulations” means regulations made under this A ct;] (g) “scheme” means any scheme framed by the Central A uthority, a State Authority or a District Authority for the purpose of giving effect to any of the provisions of this Act; (h) “State Authority” means a State Legal Services Au thority constituted under section6; "
+    },
+    "6": {
+      "section": "6",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "Constitution of State Legal Services Authority",
+      "excerpt": "CHAPTER III STATE LEGAL SERVICESAUTHORITY 3[6. Constitution of State Legal Services Authority.— (1) Every State Government shall constitute a body to be called the Legal Services Authority for the State to exercise the powers and perform the functions conferred on, or assigned to, a State Authority under this Act. (2) A State Authority shall consist of — (a) the Chief Justice of the High Court who shall be the Patron-in-Chief; (b) a serving or retired Judge of the High Court, to be nominated by the Governor, in consultation with the Chief Justice of the High Court, who shall be the Executive Chairman; and (c) such number of other members, possessing such experience and qualifications as may be prescribed by the State Government, to be nominated by that Government in consultation with the Chief Justice of the High Court. (3) The State Government shall, in consultation with the Chief Justice of the High Court, appoint a person belonging to the State Higher Judicial Servi ce, not lower in rank than that of a District Judge , as the Member-Secretary of the State Authority, to exe rcise such powers and perform such duties under the Executive Chairman of the State Authority as may be prescribed by that Government or as may be assigned to him by the Executive Chairman of that Authority. Provided that a person functioning as Secretary of a State Legal Aid and Advice Board immediately b"
+    },
+    "7": {
+      "section": "7",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "Functions of the State Authority",
+      "excerpt": "7. Functions of the State Authority.— (1) It shall be the duty of the State Authority to gi ve to effect to the policy and directions of the Central Authority. (2) Without prejudice to the generality of the functi ons referred to in sub-section (1), the State Authority shall perform all or any of the following functions, namely: — (a) give legal service to persons who satisfy the criteria laid down under this Act; (b) conduct 1[Lok Adalats, including Lok Adalats for High Court cases]; (c) undertake preventive and strategic legal aid programmes; and (d) perform such other functions as the State Authori ty may, in consultation with the 2[Central Authority], fix by regulations."
+    },
+    "9": {
+      "section": "9",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "District Legal Services Authority",
+      "excerpt": "9. District Legal Services Authority. — (1) The State Government shall, in consultation with the Chief Justice of the High Court, constitute a body to be called the District Legal Services Authority for every District in the State to exercise the powers and perform the functions conferred on, or assigned to, the District Authority under this Act. (2) A District Authority shall consist of — (a) the District Judge who shall be its Chairman; and (b) such number of other members, possessing such experience and qualifications, as may be prescribed by the State Government, to be nominated by that Government in consultation with the Chief Justice of the High Court. (3) The State Authority shall, in consultation with the Chairman of the District Authority, appoint a person belonging to the State Judicial Service not lower in rank than that of a Subordinate Judge or C ivil Judge posted at the seat of the District Judiciary a s Secretary of the District Authority to exercise s uch powers and perform such duties under the Chairman o f that Committee as may be assigned to him by such Chairman. (4) The terms of office and other conditions relating thereto, of members and Secretary of the District Authority shall be suchas may be determined by reg ulations made by the State Authority in consultatio n with the Chief Justice of the High Court. (5) The District Authority may appoint such number"
+    },
+    "10": {
+      "section": "10",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "Functions of the District Authority",
+      "excerpt": "10. Functions of the District Authority. — (1) It shall be the duty of every District Authority to perform such of the functions of the State Authorit y in the District as may be delegated to it from ti me to time by the State Authority. (2) Without prejudice to the generality of the functi ons referred to in sub-section (1), the District Authority may perform all or any of the following functions, namely: — (a) coordinate the activities of the Taluk Legal Services Committee and other legal services in the District;] (b) organize Lok Adalats within the District; and (c) perform such other functions as the State Authority may 1*** fix by regulations."
+    },
+    "11A": {
+      "section": "11A",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "Taluk Legal Services Committee",
+      "excerpt": "11A. Taluk Legal Services Committee. — (1) The State Authority may constitute a Committee, t o be called the Taluk Legal Services Committee, for each taluk or mandal or for group of taluks or mandals. (2) The Committee shall consist of — (a) The 3[senior-most Judicial Officer] operating within the jurisdiction of the Committee who shall be the ex officio Chairman; and (b) such number of other members, possessing such experience and qualifications, as may be prescribed by the State Government, to be nominated by that Government in consultation with the Chief Justice of the High Court. (3) The Committee may appoint such number of officers and other employees as may be prescribed by the State Government in consultation with the Ch ief Justice of the High Court for the efficient discharge of its functions. (4) The officers and other employees of the Committee shall be entitled to such salary and allowances and shall be subject to such other conditions of se rvice as may be prescribed by the State Government in consultation with the Chief Justice of the High Court. (5) The administrative expenses of the Committee shall be defrayed out of the District Legal Aid Fund by the District Authority."
+    },
+    "11B": {
+      "section": "11B",
+      "chapter": "III",
+      "chapterTitle": "State  Legal  Services Authority",
+      "title": "Functions of Taluk Legal Services Committee",
+      "excerpt": "11B. Functions of Taluk Legal Services Committee. — The Taluk Legal Services Committee may perform all or any of the following functions, namely: — (a) co-ordinate the activities of legal services in the taluk; (b) organize Lok Adalats within the taluk; and (c) perform such other functions as the District Authority may assign to it.]"
+    },
+    "12": {
+      "section": "12",
+      "chapter": "IV",
+      "chapterTitle": "Entitlement To Legal Services",
+      "title": "Criteria for giving legal services",
+      "excerpt": "CHAPTER IV ENTITLEMENT TO LEGAL SERVICES 12. Criteria for giving legal services. — Every person who has to file or defend a case shall be entitled to legal services under this Act if that person is — (a) a member of a Scheduled Caste or Scheduled Tribe; (b) a victim of trafficking in human beings or begar as referred to in article 23 of the Constitution; (c) a woman or a child; (d) a person with disability as defined in clause (i) of section 2 of the Persons With Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996);] (e) a person under circumstances of underserved want suchas being a victim of a mass disaster, ethnic violence, caste atrocity, flood, drought, earthquake or industrial disaster; or (f) an industrial workman; or (g) in custody, including custody in a protective home within the meaning of clause (g) of section 2 of the Immoral Traffic (Prevention) Act, 1 956 (104 of 1956), or in a juvenile home within the meaning of clause (j) of section 2 of the Juvenile Justice Act, 1986 (5 3 of 1986), or in a psychiatric hospital or psychiatric nursing home within the meaning of clause (g) of section 2 of the Mental Health Act, 1987 (14 of 1987); or (h) in receipt of annual income less than rupees nine thousand or such other higher amount as may be prescribed by the State Government, if the case is before a court other than the Sup"
+    },
+    "13": {
+      "section": "13",
+      "chapter": "IV",
+      "chapterTitle": "Entitlement To Legal Services",
+      "title": "Entitlement of legal services",
+      "excerpt": "13. Entitlement of legal services. — (1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal services provided that the concerned Authority is satisfied that such person has a prima facie case to prosecute or to defend. (2) An affidavit made by a person as to his income may be regarded as sufficient for making him eligible to the entitlement of legal services under this Act unless the concerned Authority has reason to disbelieve such affidavit."
+    },
+    "19": {
+      "section": "19",
+      "chapter": "VI",
+      "chapterTitle": "Lokadalats",
+      "title": "Organisation of Lok Adalats",
+      "excerpt": "CHAPTER VI LOK ADALATS 19. Organisation of Lok Adalats.— (1) Every State Authority or District Authority or the Supreme Court Legal Services Committee or every High Court Legal Services Committee or, as the case may be, Taluk Legal Services Committee may organize Lok Ada lats at such intervals and places and for exercising such jurisdiction and for such areas as it thinks fit. (2) Every Lok Adalat organised for an area shall consist of such number of — (a) serving or retired judicial officers; and (b) other persons, of the area as may be specified by the State Author ity or the District Authority or the Supreme Court Legal Services Committee or the High Court Legal Se rvices Committee, or as the case may be, the Taluk Legal Services Committee, organising such Lok Adalat. (3) The experience and qualifications of other person s referred to in clause (b) of sub-section (2) for Lok Adalats organised by the Supreme Court Legal Se rvices Committee shall be suchas may be prescribed by the Central Government in consultation with the Chief Justice of India. (4) The experience and qualifications of other person s referred to in clause (b) of sub-section (2) for Lok Adalats other than referred to in sub-section (3) shall be suchas may be prescribed by the State Government in consultation with the Chief Justice of the High Court. (5) A Lok Adalat shall have jurisdiction to determine and to"
+    },
+    "21": {
+      "section": "21",
+      "chapter": "VI",
+      "chapterTitle": "Lokadalats",
+      "title": "Award of Lok Adalat",
+      "excerpt": "21. Award of Lok Adalat.— (1) Every award of the Lok Adalat shall be deemed to be a decree of a civil court or, as the case may be, an order of any other court and where a compromise or settlement has been arrived at, by a Lok Adalat in a case referred to it under sub-section (1) of section 20, the court-fee paid in such case shall be refunded in the manner provided under the Court-fees Act, 1870 (7 of 1870).] (2) Every award made by a Lok Adalat shall be final and binding on all the parties to the dispute, and no appeal shall lie to any court against the award."
+    },
+    "22B": {
+      "section": "22B",
+      "chapter": "VIA",
+      "chapterTitle": "Pre-Litigation Conciliation And Settlement",
+      "title": "Establishment of Permanent Lok Adalats",
+      "excerpt": "22B. Establishment of Permanent Lok Adalats. — (1) Notwithstanding anything contained in section 19, the Central Authority or, as the case may be, every State Authority shall, by notification, establish Permanent Lok Adalats at such places and for exercising such jurisdiction in respect of one or more public utility services and for such areas as may be specified in the notification. (2) Every Permanent Lok Adalat established for an are a notified under sub-section (1) shall consist of — (a) a person who is, or has been, a district judge or additional district judge or has held judicial office higher in rank than that of a district judge, shall be the Chairman of the Permanent Lok Adalat; and (b) two other persons having adequate experience in p ublic utility service to be nominated by the Central Government or, as the case may be, the Stat e Government on the recommendation of the Central Authority or, as the case may be, the State Authority, appointed by the Central Authority or, as the case may be, the State Authority, establishing such Permanent Lok Adalat and the other terms and condit ions of the appointment of the Chairman and other persons referred to in clause (b) shall be suchas may be prescribed by the Central Government."
+    }
+  },
+  "relatedActs": {
+    "family_maintenance": [
+      {
+        "act": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+        "section": "Section 144",
+        "title": "Order for maintenance of wives, children and parents"
+      },
+      {
+        "act": "Family Courts Act, 1984",
+        "section": "Sections 3, 7, 9",
+        "title": "Establishment, jurisdiction & duty to make efforts for settlement"
+      },
+      {
+        "act": "Protection of Women from Domestic Violence Act, 2005",
+        "section": "Sections 9, 12, 20",
+        "title": "Protection Officers, application to Magistrate & monetary reliefs"
+      }
+    ],
+    "wages_work": [
+      {
+        "act": "Code on Wages, 2019",
+        "section": "Sections 17, 18, 45",
+        "title": "Time limit for payment, permissible deductions & claims procedure"
+      }
+    ],
+    "housing_tenancy": [
+      {
+        "act": "Transfer of Property Act, 1882",
+        "section": "Sections 105, 108, 111",
+        "title": "Lease defined, rights/liabilities of lessor & lessee, determination of lease"
+      }
+    ],
+    "consumer_civil": [
+      {
+        "act": "Consumer Protection Act, 2019",
+        "section": "Sections 34, 35, 38",
+        "title": "District Commission jurisdiction, complaint filing & admission procedure"
+      }
+    ],
+    "criminal_custody": [
+      {
+        "act": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+        "section": "Section 341",
+        "title": "Legal aid to accused at State expense in certain cases"
+      }
+    ],
+    "other": [
+      {
+        "act": "Legal Services Authorities Act, 1987",
+        "section": "Sections 2(c), 12, 13",
+        "title": "Meaning of legal service, criteria & authority determination"
+      }
+    ]
+  }
+}

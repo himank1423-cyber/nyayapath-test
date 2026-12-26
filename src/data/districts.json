@@ -1,0 +1,497 @@
+[
+  {
+    "id": "nalsa-hq",
+    "level": "SLSA",
+    "levelLabel": { "en": "National · NALSA", "hi": "राष्ट्रीय · नालसा" },
+    "state": "National",
+    "name": {
+      "en": "National Legal Services Authority (NALSA)",
+      "hi": "राष्ट्रीय विधिक सेवा प्राधिकरण (नालसा)"
+    },
+    "scope": {
+      "en": "Apex public body under Section 3 of the Legal Services Authorities Act, 1987. Policy, schemes, and directory links to State Legal Services Authorities across India.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 3 के अंतर्गत शीर्ष सार्वजनिक निकाय। नीतियां, योजनाएं और भारत भर के राज्य प्राधिकरणों के लिंक।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/",
+    "portalLabel": "nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Official national portal — see nalsa.gov.in/directory/ for full state directory updates.",
+      "hi": "आधिकारिक राष्ट्रीय पोर्टल — नवीनतम राज्य निर्देशिका हेतु nalsa.gov.in/directory/ देखें।"
+    }
+  },
+  {
+    "id": "helpline-15100",
+    "level": "Helpline",
+    "levelLabel": { "en": "Helpline", "hi": "हेल्पलाइन" },
+    "state": "National",
+    "name": {
+      "en": "National Free Legal Aid Helpline (15100)",
+      "hi": "राष्ट्रीय निःशुल्क विधिक सहायता हेल्पलाइन (15100)"
+    },
+    "scope": {
+      "en": "Toll-free telephone entry point for general legal aid guidance and referral to the appropriate state or district authority.",
+      "hi": "सामान्य विधिक सहायता मार्गदर्शन और उपयुक्त राज्य या जिला प्राधिकरण से जुड़ने के लिए टोल-फ्री नंबर।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/legal-aid/",
+    "portalLabel": "nalsa.gov.in/legal-aid",
+    "isSample": false,
+    "lastVerified": "2026-12-10",
+    "verificationNote": {
+      "en": "Confirm live transfer hours and regional language availability when calling.",
+      "hi": "कॉल करने पर वर्तमान समय और क्षेत्रीय भाषा उपलब्धता की पुष्टि करें।"
+    }
+  },
+  {
+    "id": "mpslsa-jabalpur",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Madhya Pradesh State Legal Services Authority (MPSLSA)",
+      "hi": "मध्य प्रदेश राज्य विधिक सेवा प्राधिकरण (MPSLSA)"
+    },
+    "scope": {
+      "en": "State Authority constituted under Section 6 of the Legal Services Authorities Act, 1987. Oversees DLSAs, Lok Adalats, and state-level legal aid programs across Madhya Pradesh.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 6 के तहत गठित राज्य प्राधिकरण। मध्य प्रदेश में डीएलएसए, लोक अदालत और राज्य स्तरीय सहायता का समन्वय।"
+    },
+    "phone": "0761-2678352, 2624537",
+    "phoneHref": "tel:+917612678352",
+    "email": "mplsajab[at]nic[dot]in",
+    "grievanceEmail": "grievance[dot]mpslsa[at]gmail[dot]com",
+    "address": "574, South Civil Lines, Pachpedi, Jabalpur, Madhya Pradesh 482002",
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-18",
+    "verificationNote": {
+      "en": "Verified headquarters contact details from official MPSLSA portal & NALSA Directory.",
+      "hi": "आधिकारिक MPSLSA पोर्टल और नालसा निर्देशिका से सत्यापित मुख्यालय विवरण।"
+    }
+  },
+  {
+    "id": "bhopal-dlsa-sample",
+    "level": "DLSA",
+    "levelLabel": { "en": "DLSA", "hi": "डीएलएसए (जिला)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Bhopal DLSA (Sample Entry)",
+      "hi": "भोपाल जिला विधिक सेवा प्राधिकरण (नमूना प्रविष्टि)"
+    },
+    "scope": {
+      "en": "District-level authority placeholder under Section 9 of the 1987 Act for intake, application guidance, and Lok Adalat referrals in Bhopal district.",
+      "hi": "भोपाल जिले में सहायता, आवेदन मार्गदर्शन और लोक अदालत संदर्भ के लिए धारा 9 के तहत जिला स्तरीय नमूना प्रविष्टि।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": true,
+    "lastVerified": "2025-07-05",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Confirm exact local desk address, phone, and visiting hours directly.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। स्थानीय पता, फोन और समय की सीधी पुष्टि करें।"
+    }
+  },
+  {
+    "id": "indore-dlsa-sample",
+    "level": "DLSA",
+    "levelLabel": { "en": "DLSA", "hi": "डीएलएसए (जिला)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Indore DLSA (Sample Entry)",
+      "hi": "इंदौर जिला विधिक सेवा प्राधिकरण (नमूना प्रविष्टि)"
+    },
+    "scope": {
+      "en": "District-level authority placeholder under Section 9 of the 1987 Act for intake, application guidance, and Lok Adalat referrals in Indore district.",
+      "hi": "इंदौर जिले में सहायता, आवेदन मार्गदर्शन और लोक अदालत संदर्भ के लिए धारा 9 के तहत जिला स्तरीय नमूना प्रविष्टि।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": true,
+    "lastVerified": "2025-07-05",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Confirm exact local desk address, phone, and visiting hours directly.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। स्थानीय पता, फोन और समय की सीधी पुष्टि करें।"
+    }
+  },
+  {
+    "id": "dslsa-delhi",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Delhi",
+    "name": {
+      "en": "Delhi State Legal Services Authority (DSLSA)",
+      "hi": "दिल्ली राज्य विधिक सेवा प्राधिकरण (DSLSA)"
+    },
+    "scope": {
+      "en": "Constituted under the Legal Services Authorities Act, 1987. Provides legal aid, Lok Adalats, and District Legal Services Authorities across Delhi.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के अंतर्गत गठित। दिल्ली में विधिक सहायता, लोक अदालत और जिला प्राधिकरणों का संचालन।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": "legalaidwing-dslsa[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://dslsa.org/",
+    "portalLabel": "dslsa.org",
+    "isSample": false,
+    "lastVerified": "2026-12-24",
+    "verificationNote": {
+      "en": "Official DSLSA portal (Hindi version also available at dslsa.org/hindi/).",
+      "hi": "आधिकारिक DSLSA पोर्टल (हिंदी संस्करण dslsa.org/hindi/ पर उपलब्ध)।"
+    }
+  },
+  {
+    "id": "mslsa-maharashtra",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Maharashtra",
+    "name": {
+      "en": "Maharashtra State Legal Services Authority (MSLSA)",
+      "hi": "महाराष्ट्र राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "State Authority listed in the official NALSA Directory covering legal services, mediation, and district authorities across Maharashtra.",
+      "hi": "महाराष्ट्र में विधिक सहायता, मध्यस्थता और जिला प्राधिकरणों का समन्वय करने वाला आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "022-22691395, 22691358",
+    "phoneHref": "tel:+912222691395",
+    "email": "mslsa-bhc[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://maharashtra.nalsa.gov.in/",
+    "portalLabel": "maharashtra.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "kslsa-karnataka",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Karnataka",
+    "name": {
+      "en": "Karnataka State Legal Services Authority (KSLSA)",
+      "hi": "कर्नाटक राज्य विधिक सेवा प्राधिकरण (KSLSA)"
+    },
+    "scope": {
+      "en": "Legal Aid, Lok Adalat, Victim Compensation Scheme, Mediation, PLV lists, and panel lawyer directory across Karnataka.",
+      "hi": "कर्नाटक में विधिक सहायता, लोक अदालत, पीड़ित मुआवजा योजना, मध्यस्थता और पैनल अधिवक्ता निर्देशिका।"
+    },
+    "phone": "080-22111875, 22111714",
+    "phoneHref": "tel:+918022111875",
+    "email": "karslsa[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://karnataka.nalsa.gov.in/",
+    "portalLabel": "karnataka.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "kelsa-kerala",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Kerala",
+    "name": {
+      "en": "Kerala State Legal Services Authority (KeLSA)",
+      "hi": "केरल राज्य विधिक सेवा प्राधिकरण (KeLSA)"
+    },
+    "scope": {
+      "en": "State Authority overseeing DLSAs, TLSCs, and free legal aid initiatives across Kerala.",
+      "hi": "केरल में डीएलएसए, टीएलएससी और निःशुल्क विधिक सहायता कार्यक्रमों का संचालन।"
+    },
+    "phone": "0484-2396717, 2562919",
+    "phoneHref": "tel:+914842396717",
+    "email": "kelsakerala[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://kerala.nalsa.gov.in/",
+    "portalLabel": "kerala.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "upslsa-uttar-pradesh",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Uttar Pradesh",
+    "name": {
+      "en": "Uttar Pradesh State Legal Services Authority (UPSLSA)",
+      "hi": "उत्तर प्रदेश राज्य विधिक सेवा प्राधिकरण (UPSLSA)"
+    },
+    "scope": {
+      "en": "Official state portal for free legal services, Lok Adalats, and district-level referrals across Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश में निःशुल्क विधिक सेवाएं, लोक अदालत और जिला संदर्भ हेतु आधिकारिक राज्य पोर्टल।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://uttarpradesh.nalsa.gov.in/",
+    "portalLabel": "uttarpradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-14",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Check portal for current office phone and district directory.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला विवरण और फोन हेतु पोर्टल देखें।"
+    }
+  },
+  {
+    "id": "rslsa-rajasthan",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Rajasthan",
+    "name": {
+      "en": "Rajasthan State Legal Services Authority (RSLSA)",
+      "hi": "राजस्थान राज्य विधिक सेवा प्राधिकरण (RSLSA)"
+    },
+    "scope": {
+      "en": "State Authority advancing access to justice, legal aid applications, and Lok Adalat conciliation across Rajasthan.",
+      "hi": "राजस्थान में न्याय तक पहुंच, विधिक सहायता आवेदन और लोक अदालत सुलह हेतु राज्य प्राधिकरण।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://rajasthan.nalsa.gov.in/",
+    "portalLabel": "rajasthan.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-14",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Confirm district desk contact details on the portal.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला डेस्क विवरण पोर्टल पर जांचें।"
+    }
+  },
+  {
+    "id": "hslsa-haryana",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Haryana",
+    "name": {
+      "en": "Haryana State Legal Services Authority (HALSA)",
+      "hi": "हरियाणा राज्य विधिक सेवा प्राधिकरण (HALSA)"
+    },
+    "scope": {
+      "en": "Coordinates legal aid services, Lok Adalats, and district legal services committees throughout Haryana.",
+      "hi": "हरियाणा भर में विधिक सहायता, लोक अदालत और जिला समितियों का समन्वय।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://haryana.nalsa.gov.in/",
+    "portalLabel": "haryana.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-22",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Confirm district desk hours and phone numbers directly.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला समय और नंबर सीधे जांचें।"
+    }
+  },
+  {
+    "id": "apslsa-andhra-pradesh",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Andhra Pradesh",
+    "name": {
+      "en": "Andhra Pradesh State Legal Services Authority (APSLSA)",
+      "hi": "आंध्र प्रदेश राज्य विधिक सेवा प्राधिकरण (APSLSA)"
+    },
+    "scope": {
+      "en": "Functions through the High Court Legal Services Committee and District Legal Services Authorities across Andhra Pradesh.",
+      "hi": "आंध्र प्रदेश में उच्च न्यायालय समिति और जिला विधिक सेवा प्राधिकरणों के माध्यम से कार्यरत।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://andhrapradesh.nalsa.gov.in/",
+    "portalLabel": "andhrapradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-18",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "tslsa-telangana",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Telangana",
+    "name": {
+      "en": "Telangana State Legal Services Authority (TSLSA)",
+      "hi": "तेलंगाना राज्य विधिक सेवा प्राधिकरण (TSLSA)"
+    },
+    "scope": {
+      "en": "Provides free legal aid services, legal awareness initiatives, and Lok Adalat referrals across Telangana.",
+      "hi": "तेलंगाना में निःशुल्क विधिक सेवाएं, विधिक जागरूकता और लोक अदालत संदर्भ।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://telangana.nalsa.gov.in/",
+    "portalLabel": "telangana.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-21",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "hpslsa-himachal",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Himachal Pradesh",
+    "name": {
+      "en": "Himachal Pradesh State Legal Services Authority (HPSLSA)",
+      "hi": "हिमाचल प्रदेश राज्य विधिक सेवा प्राधिकरण (HPSLSA)"
+    },
+    "scope": {
+      "en": "Directory of panel lawyers, legal aid clinics, and district legal services across Himachal Pradesh.",
+      "hi": "हिमाचल प्रदेश में पैनल अधिवक्ता, विधिक सहायता क्लीनिक और जिला सेवाएं।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://himachalpradesh.nalsa.gov.in/",
+    "portalLabel": "himachalpradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-21",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "mslsa-meghalaya",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Meghalaya",
+    "name": {
+      "en": "Meghalaya State Legal Services Authority (MSLSA)",
+      "hi": "मेघालय राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Meghalaya.",
+      "hi": "मेघालय के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "0364-2501051",
+    "phoneHref": "tel:+913642501051",
+    "email": "mslsa-meg[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://meghalaya.nalsa.gov.in/",
+    "portalLabel": "meghalaya.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "maslsa-manipur",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Manipur",
+    "name": {
+      "en": "Manipur State Legal Services Authority (MASLSA)",
+      "hi": "मणिपुर राज्य विधिक सेवा प्राधिकरण (MASLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Manipur.",
+      "hi": "मणिपुर के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "9436239666",
+    "phoneHref": "tel:+919436239666",
+    "email": "maslsa[dot]imphal[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://manipur.nalsa.gov.in/",
+    "portalLabel": "manipur.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "mslsa-mizoram",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Mizoram",
+    "name": {
+      "en": "Mizoram State Legal Services Authority (MSLSA)",
+      "hi": "मिज़ोरम राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Mizoram.",
+      "hi": "मिज़ोरम के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "0389-2336621",
+    "phoneHref": "tel:+913892336621",
+    "email": "slsamizoram[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://mizoram.nalsa.gov.in/",
+    "portalLabel": "mizoram.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "tlsc-guide-sample",
+    "level": "TLSC",
+    "levelLabel": { "en": "TLSC", "hi": "टीएलएससी (तालुक)" },
+    "state": "All States",
+    "name": {
+      "en": "Taluk Legal Services Committee — Local Lookup",
+      "hi": "तालुक विधिक सेवा समिति — स्थानीय खोज"
+    },
+    "scope": {
+      "en": "Constituted under Section 11A of the 1987 Act for taluks, mandals, or groups of taluks to coordinate legal services and organize Lok Adalats locally.",
+      "hi": "अधिनियम 1987 की धारा 11क के अंतर्गत तालुक या मंडल स्तर पर विधिक सेवा समन्वय और लोक अदालत आयोजन हेतु समिति।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/directory/",
+    "portalLabel": "nalsa.gov.in/directory",
+    "isSample": true,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Select your state via NALSA to locate the nearest taluk committee.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। निकटतम तालुक समिति खोजने हेतु नालसा पोर्टल देखें।"
+    }
+  }
+]

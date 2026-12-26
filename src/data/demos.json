@@ -1,0 +1,174 @@
+[
+  {
+    "id": "meera-verma",
+    "caseLabel": "Case 01",
+    "name": "Meera Verma",
+    "shortTitle": {
+      "en": "Family maintenance dispute",
+      "hi": "पारिवारिक भरण-पोषण विवाद"
+    },
+    "officeLabel": {
+      "en": "Bhopal DLSA (Sample)",
+      "hi": "भोपाल डीएलएसए (नमूना)"
+    },
+    "summary": {
+      "en": "Category-based public pathway (woman — Section 12(c) criterion). Appears aligned — authority decides.",
+      "hi": "श्रेणी-आधारित सार्वजनिक मार्ग (महिला — धारा 12(ग) मानदंड)। प्रथम दृष्टया संरेखित — अंतिम निर्णय प्राधिकरण का।"
+    },
+    "status": "aligned_authority",
+    "answers": {
+      "situation": "family_maintenance",
+      "category": "woman_child",
+      "income": "check_state_limit",
+      "state": "Madhya Pradesh",
+      "districtId": "bhopal-dlsa-sample"
+    },
+    "selectedDistrictId": "bhopal-dlsa-sample",
+    "pathwayNote": {
+      "en": "Category-based public pathway (woman — public Section 12(c) criterion)",
+      "hi": "श्रेणी-आधारित सार्वजनिक मार्ग (महिला — धारा 12(ग) सार्वजनिक मानदंड)"
+    },
+    "checklist": [
+      {
+        "id": "demo-m-1",
+        "group": "identity",
+        "title": { "en": "Photo ID (copy)", "hi": "फोटो पहचान पत्र (प्रति)" },
+        "hint": { "en": "Keep a photocopy ready for the intake desk.", "hi": "सहायता डेस्क के लिए एक फोटोकॉपी तैयार रखें।" },
+        "checked": true,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-m-2",
+        "group": "identity",
+        "title": { "en": "Address proof (copy)", "hi": "पते का प्रमाण (प्रति)" },
+        "hint": { "en": "Confirms local district jurisdiction in Bhopal.", "hi": "भोपाल में स्थानीय जिला अधिकार क्षेत्र की पुष्टि हेतु।" },
+        "checked": true,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-m-3",
+        "group": "case_papers",
+        "title": { "en": "Marriage / family details (if available)", "hi": "विवाह / पारिवारिक विवरण (यदि उपलब्ध हो)" },
+        "hint": { "en": "Bring copies only if accessible safely.", "hi": "सुरक्षित रूप से उपलब्ध होने पर ही प्रतियां साथ लाएं।" },
+        "checked": false,
+        "hidden": false,
+        "note": "Have marriage date noted; confirm if copy is required at first visit."
+      },
+      {
+        "id": "demo-m-4",
+        "group": "case_papers",
+        "title": { "en": "Summary of dispute / prior notices", "hi": "विवाद का संक्षिप्त विवरण / पूर्व नोटिस" },
+        "hint": { "en": "Short dated notes help the intake officer understand the timeline.", "hi": "संक्षिप्त तिथि-वार टिप्पणी डेस्क अधिकारी की मदद करती है।" },
+        "checked": true,
+        "hidden": false,
+        "note": "Drafted 1-page timeline covering the past 8 months."
+      },
+      {
+        "id": "demo-m-5",
+        "group": "eligibility_proof",
+        "title": { "en": "Confirm Section 12(c) intake form at desk", "hi": "डेस्क पर धारा 12(ग) आवेदन प्रपत्र की पुष्टि करें" },
+        "hint": { "en": "Women are listed under Section 12(c); final determination rests with the Authority under Section 13(1).", "hi": "महिलाएं धारा 12(ग) में सूचीबद्ध हैं; अंतिम निर्णय धारा 13(1) के तहत प्राधिकरण का होगा।" },
+        "checked": false,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-m-6",
+        "group": "questions",
+        "title": { "en": "Ask about Family Court counselling / mediation options", "hi": "पारिवारिक न्यायालय परामर्श / मध्यस्थता विकल्पों के बारे में पूछें" },
+        "hint": { "en": "See Family Courts Act, 1984 S.9 and Lok Adalat options.", "hi": "पारिवारिक न्यायालय अधिनियम, 1984 धारा 9 एवं लोक अदालत विकल्प देखें।" },
+        "checked": false,
+        "hidden": false,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "rohan-patel",
+    "caseLabel": "Case 02",
+    "name": "Rohan Patel",
+    "shortTitle": {
+      "en": "Unpaid wages & rental deposit",
+      "hi": "बकाया वेतन और किराया जमानत राशि"
+    },
+    "officeLabel": {
+      "en": "Indore DLSA (Sample)",
+      "hi": "इंदौर डीएलएसए (नमूना)"
+    },
+    "summary": {
+      "en": "Income / workman verification pathway. Needs verification — confirm local criteria and documents.",
+      "hi": "आय / कामगार सत्यापन मार्ग। सत्यापन आवश्यक — स्थानीय मानदंड व दस्तावेज जांचें।"
+    },
+    "status": "needs_verification",
+    "answers": {
+      "situation": "wages_work",
+      "category": "industrial_workman",
+      "income": "below_threshold_verify",
+      "state": "Madhya Pradesh",
+      "districtId": "indore-dlsa-sample"
+    },
+    "selectedDistrictId": "indore-dlsa-sample",
+    "pathwayNote": {
+      "en": "Income / workman verification pathway (confirm Section 12(f) & 12(h) locally)",
+      "hi": "आय / कामगार सत्यापन मार्ग (धारा 12(च) व 12(ज) की स्थानीय पुष्टि करें)"
+    },
+    "checklist": [
+      {
+        "id": "demo-r-1",
+        "group": "identity",
+        "title": { "en": "Photo ID (copy)", "hi": "फोटो पहचान पत्र (प्रति)" },
+        "hint": { "en": "Basic identity record for the intake application.", "hi": "सहायता आवेदन हेतु सामान्य पहचान दस्तावेज।" },
+        "checked": true,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-r-2",
+        "group": "identity",
+        "title": { "en": "Address proof (copy)", "hi": "पते का प्रमाण (प्रति)" },
+        "hint": { "en": "Helps confirm local Indore DLSA jurisdiction.", "hi": "इंदौर डीएलएसए अधिकार क्षेत्र की पुष्टि हेतु।" },
+        "checked": false,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-r-3",
+        "group": "eligibility_proof",
+        "title": { "en": "Income proof OR ask desk about self-declaration affidavit", "hi": "आय प्रमाण या डेस्क से स्व-घोषणा शपथ-पत्र के बारे में पूछें" },
+        "hint": { "en": "State income thresholds vary. Section 13(2) notes an affidavit may be considered unless questioned.", "hi": "राज्य आय सीमा भिन्न होती है। धारा 13(2) में शपथ-पत्र का उल्लेख है।" },
+        "checked": false,
+        "hidden": false,
+        "note": "Need to ask whether a self-declaration affidavit is accepted while awaiting salary slips."
+      },
+      {
+        "id": "demo-r-4",
+        "group": "case_papers",
+        "title": { "en": "Payment messages / rent agreement", "hi": "भुगतान संदेश / किरायानामा" },
+        "hint": { "en": "Screenshots or copies showing dates and amounts discussed.", "hi": "तिथि और राशि दर्शाने वाले स्क्रीनशॉट या प्रतियां।" },
+        "checked": true,
+        "hidden": false,
+        "note": "Saved WhatsApp payment reminders and deposit transfer screenshot."
+      },
+      {
+        "id": "demo-r-5",
+        "group": "case_papers",
+        "title": { "en": "Employer / landlord details", "hi": "नियोक्ता / मकान मालिक का विवरण" },
+        "hint": { "en": "Names, workplace or property address, and contact details if available.", "hi": "उपलब्ध होने पर नाम, कार्यस्थल/संपत्ति का पता और संपर्क विवरण।" },
+        "checked": false,
+        "hidden": false,
+        "note": ""
+      },
+      {
+        "id": "demo-r-6",
+        "group": "questions",
+        "title": { "en": "Ask: Does Code on Wages claim or Lok Adalat fit better?", "hi": "पूछें: क्या वेतन संहिता दावा या लोक अदालत अधिक उपयुक्त है?" },
+        "hint": { "en": "Confirm forum and whether Section 12(f) workman criterion applies.", "hi": "यह भी पूछें कि क्या धारा 12(च) कामगार मानदंड लागू होता है।" },
+        "checked": false,
+        "hidden": false,
+        "note": ""
+      }
+    ]
+  }
+]
