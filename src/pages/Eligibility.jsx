@@ -570,6 +570,45 @@ export function Eligibility({
                         </div>
                       </div>
 
+                      {Array.isArray(guide.departments) && guide.departments.length > 0 && (
+                        <div className="space-y-2.5 pt-1">
+                          <p className="text-[0.74rem] font-semibold uppercase tracking-[0.07em] text-accent flex items-center gap-1.5">
+                            <Building2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                            <span>
+                              {lang === 'hi'
+                                ? 'इस मामले से जुड़े प्रमुख सरकारी विभाग'
+                                : 'Departments Connected to This Matter'}
+                            </span>
+                          </p>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            {guide.departments.map((dept, i) => (
+                              <div
+                                key={i}
+                                className="p-3.5 rounded-xl bg-canvas-alt/70 border border-line flex items-start justify-between gap-2.5"
+                              >
+                                <div className="space-y-0.5 min-w-0">
+                                  <h3 className="font-sans text-[0.88rem] font-semibold text-ink leading-snug">
+                                    {tText(dept.name, lang)}
+                                  </h3>
+                                  <p className="text-[0.8rem] text-ink-muted leading-snug">
+                                    {tText(dept.role, lang)}
+                                  </p>
+                                </div>
+                                {dept.contact && (
+                                  <a
+                                    href={`tel:${dept.contact}`}
+                                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface border border-accent-line text-accent hover:bg-accent hover:text-on-accent text-[0.75rem] font-semibold tabular-nums shrink-0 transition-colors"
+                                  >
+                                    <Phone className="w-3 h-3" aria-hidden="true" />
+                                    <span>{dept.contact}</span>
+                                  </a>
+                                )}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
                       <ol className="space-y-3.5">
                         {guide.steps.map((s, idx) => (
                           <li key={idx} className="flex items-start gap-3.5">
