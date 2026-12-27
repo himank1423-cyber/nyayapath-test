@@ -87,10 +87,10 @@
       "sectionClause": "S.12(c)",
       "isPublicCategory": true,
       "icon": "HeartHandshake",
-      "label": { "en": "Woman or child", "hi": "महिला या बालक" },
+      "label": { "en": "I am a woman or child", "hi": "मैं महिला या बच्चा / नाबालिग हूं" },
       "helper": {
-        "en": "Listed as a public category under Section 12(c) of the 1987 Act.",
-        "hi": "अधिनियम 1987 की धारा 12(ग) के अंतर्गत सार्वजनिक श्रेणी में सूचीबद्ध।"
+        "en": "Eligible to apply regardless of income (Section 12(c)).",
+        "hi": "आय की परवाह किए बिना निःशुल्क सहायता हेतु आवेदन कर सकती हैं (धारा 12(ग))।"
       }
     },
     {
@@ -98,10 +98,10 @@
       "sectionClause": "S.12(a)",
       "isPublicCategory": true,
       "icon": "BookOpen",
-      "label": { "en": "SC / ST member", "hi": "अनुसूचित जाति / जनजाति सदस्य" },
+      "label": { "en": "I belong to SC or ST", "hi": "मैं अनुसूचित जाति / जनजाति (SC/ST) से हूं" },
       "helper": {
-        "en": "Member of a Scheduled Caste or Scheduled Tribe under Section 12(a).",
-        "hi": "धारा 12(क) के अंतर्गत अनुसूचित जाति या अनुसूचित जनजाति के सदस्य।"
+        "en": "Scheduled Caste or Scheduled Tribe member (Section 12(a)).",
+        "hi": "अनुसूचित जाति या जनजाति के सदस्य (धारा 12(क))।"
       }
     },
     {
@@ -109,10 +109,10 @@
       "sectionClause": "S.12(d)",
       "isPublicCategory": true,
       "icon": "Accessibility",
-      "label": { "en": "Person with disability", "hi": "दिव्यांग व्यक्ति" },
+      "label": { "en": "I have a disability", "hi": "मैं दिव्यांग व्यक्ति हूं" },
       "helper": {
-        "en": "Listed under Section 12(d); confirm current certificate requirements locally.",
-        "hi": "धारा 12(घ) के अंतर्गत सूचीबद्ध; वर्तमान प्रमाण-पत्र आवश्यकताओं की स्थानीय पुष्टि करें।"
+        "en": "Check with the local desk which certificate is accepted (Section 12(d)).",
+        "hi": "स्थानीय डेस्क पर जांचें कि कौन-सा प्रमाण-पत्र मान्य है (धारा 12(घ))।"
       }
     },
     {
@@ -120,10 +120,10 @@
       "sectionClause": "S.12(f)",
       "isPublicCategory": true,
       "icon": "Wrench",
-      "label": { "en": "Industrial workman", "hi": "औद्योगिक कामगार" },
+      "label": { "en": "I am a factory / industrial worker", "hi": "मैं औद्योगिक / फैक्ट्री कामगार हूं" },
       "helper": {
-        "en": "Listed under Section 12(f); authority verifies employment category locally.",
-        "hi": "धारा 12(च) के अंतर्गत सूचीबद्ध; प्राधिकरण स्थानीय रूप से कामगार श्रेणी की पुष्टि करता है।"
+        "en": "The office checks your work details locally (Section 12(f)).",
+        "hi": "कार्यालय स्थानीय स्तर पर आपके कार्य विवरण की पुष्टि करेगा (धारा 12(च))।"
       }
     },
     {
@@ -131,10 +131,10 @@
       "sectionClause": "S.12(g)",
       "isPublicCategory": true,
       "icon": "Lock",
-      "label": { "en": "Person in custody", "hi": "अभिरक्षा में व्यक्ति" },
+      "label": { "en": "I (or a family member) am in jail / custody", "hi": "मैं (या परिवार का सदस्य) जेल / हिरासत में हूं" },
       "helper": {
-        "en": "Including protective homes, juvenile homes, or psychiatric institutions.",
-        "hi": "संरक्षण गृह, किशोर गृह या मानसिक स्वास्थ्य संस्थान में निरुद्ध व्यक्ति सहित।"
+        "en": "Also covers juvenile homes, protective homes, or mental health facilities.",
+        "hi": "किशोर गृह, संरक्षण गृह या मानसिक स्वास्थ्य संस्थान भी इसमें शामिल हैं।"
       }
     },
     {
@@ -142,10 +142,10 @@
       "sectionClause": "S.12(b) & (e)",
       "isPublicCategory": true,
       "icon": "LifeBuoy",
-      "label": { "en": "Victim of disaster, atrocity, or trafficking", "hi": "आपदा, अत्याचार या मानव तस्करी से पीड़ित" },
+      "label": { "en": "I faced a disaster, violence, or forced labour", "hi": "मैं आपदा, हिंसा या बंधुआ मजदूरी से पीड़ित हूं" },
       "helper": {
-        "en": "Covers trafficking/begar (S.12(b)) and mass disaster or caste atrocity (S.12(e)).",
-        "hi": "मानव तस्करी/बेगार (धारा 12(ख)) तथा आपदा या अत्याचार (धारा 12(ङ)) शामिल।"
+        "en": "Covers flood, earthquake, caste atrocity, or human trafficking.",
+        "hi": "बाढ़, भूकंप, अत्याचार या मानव तस्करी जैसी परिस्थितियां शामिल हैं।"
       }
     },
     {
@@ -153,10 +153,10 @@
       "sectionClause": "S.12(h)",
       "isPublicCategory": false,
       "icon": "FileText",
-      "label": { "en": "Senior citizen / income-based inquiry", "hi": "वरिष्ठ नागरिक / आय-आधारित जानकारी" },
+      "label": { "en": "I am a senior citizen or want to check by income", "hi": "मैं वरिष्ठ नागरिक हूं या आय के आधार पर देखना चाहता/चाहती हूं" },
       "helper": {
-        "en": "Income thresholds differ by state and court level — ask your DLSA/SLSA.",
-        "hi": "आय सीमा राज्य और न्यायालय के स्तर के अनुसार अलग होती है — स्थानीय कार्यालय में पुष्टि करें।"
+        "en": "Yearly income limits depend on your state — we’ll show yours next.",
+        "hi": "वार्षिक आय सीमा आपके राज्य पर निर्भर करती है — अगले चरण में देखें।"
       }
     },
     {
@@ -164,10 +164,10 @@
       "sectionClause": "S.12 & S.13",
       "isPublicCategory": false,
       "icon": "MinusCircle",
-      "label": { "en": "Prefer not to say / Unsure", "hi": "नहीं बताना चाहते / निश्चित नहीं" },
+      "label": { "en": "Not sure / Skip for now", "hi": "पक्का नहीं है / अभी छोड़ें" },
       "helper": {
-        "en": "You can still prepare a general checklist and speak directly with an intake desk.",
-        "hi": "आप फिर भी सामान्य तैयारी सूची बना सकते हैं और सहायता डेस्क से सीधे बात कर सकते हैं।"
+        "en": "No problem — you can still get your checklist and call 15100.",
+        "hi": "कोई बात नहीं — आप फिर भी अपनी सूची बना सकते हैं और 15100 पर कॉल कर सकते हैं।"
       }
     }
   ],
@@ -175,28 +175,28 @@
     {
       "id": "check_state_limit",
       "icon": "Search",
-      "label": { "en": "Need to check my state’s limit", "hi": "मुझे अपने राज्य की सीमा जाननी है" },
+      "label": { "en": "I don’t know my state’s income limit", "hi": "मुझे अपने राज्य की आय सीमा नहीं पता" },
       "helper": {
-        "en": "Annual income limits are notified separately by each State Government and court level.",
-        "hi": "वार्षिक आय सीमा प्रत्येक राज्य सरकार और न्यायालय स्तर के लिए अलग से अधिसूचित होती है।"
+        "en": "Show me my state’s official yearly income limit on the next screen.",
+        "hi": "अगले पेज पर मुझे मेरे राज्य की आधिकारिक सालाना आय सीमा दिखाएं।"
       }
     },
     {
       "id": "below_threshold_verify",
       "icon": "ClipboardCheck",
-      "label": { "en": "Below state threshold (needs official verification)", "hi": "संभवतः राज्य सीमा से कम (आधिकारिक पुष्टि आवश्यक)" },
+      "label": { "en": "My yearly income is low / below the limit", "hi": "मेरी सालाना आय कम है / सीमा से नीचे है" },
       "helper": {
-        "en": "Only the Legal Services Authority can verify income documents or affidavits under Section 13(2).",
-        "hi": "धारा 13(2) के तहत आय दस्तावेज या शपथ-पत्र की पुष्टि केवल विधिक सेवा प्राधिकरण करता है।"
+        "en": "The office will confirm your income proof or a simple signed affidavit.",
+        "hi": "कार्यालय आपके आय प्रमाण या सामान्य शपथ-पत्र की पुष्टि करेगा।"
       }
     },
     {
       "id": "above_or_unsure",
       "icon": "Info",
-      "label": { "en": "Above threshold / unsure", "hi": "सीमा से अधिक / निश्चित नहीं" },
+      "label": { "en": "My income may be higher / I’m not sure", "hi": "मेरी आय अधिक हो सकती है / पक्का नहीं है" },
       "helper": {
-        "en": "Some Section 12 categories do not depend on income. Always confirm locally.",
-        "hi": "धारा 12 की कुछ श्रेणियां आय पर निर्भर नहीं होतीं। हमेशा स्थानीय स्तर पर पुष्टि करें।"
+        "en": "Women, children, SC/ST, and some other groups don’t need an income limit. Always confirm locally.",
+        "hi": "महिलाओं, बच्चों, SC/ST और कुछ अन्य समूहों के लिए आय सीमा आवश्यक नहीं है। स्थानीय स्तर पर पुष्टि करें।"
       }
     }
   ]

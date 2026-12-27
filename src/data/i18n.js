@@ -127,14 +127,14 @@ export const i18n = {
           why: 'Different disputes sometimes have dedicated forums such as Family Courts, Labour authorities, Consumer Commissions, or Lok Adalats. This helps surface helpful questions for the intake desk — not legal advice.',
         },
         category: {
-          title: 'Do any public Section 12 categories apply?',
-          subtitle: 'Based on Section 12 of the Legal Services Authorities Act, 1987. Select the closest option or choose “Prefer not to say / Unsure”.',
-          why: 'Section 12 lists specific categories of persons for whom the Act provides free legal services. Only the official Legal Services Authority verifies documents and determines entitlement under Section 13(1).',
+          title: 'About you — do any of these fit you?',
+          subtitle: 'This question is about YOU (the person asking for a free lawyer), not the person you have a case against. Pick the closest option or skip.',
+          why: 'Under Section 12 of the Legal Services Authorities Act, 1987, people in these groups can apply for free legal help. Only the official office makes the final decision (Section 13(1)).',
         },
         income: {
-          title: 'What is your income verification context?',
-          subtitle: 'Annual income thresholds vary by State Government and court level (Section 12(h)). We do not run a hardcoded pass/fail check.',
-          why: 'Section 12(h) explicitly leaves higher thresholds to each State and Central Government. Section 13(2) also states an income affidavit may be considered unless questioned by the Authority.',
+          title: 'What about your yearly income?',
+          subtitle: 'Free legal help sometimes depends on how much you earn in a year. Every state has its own limit — we’ll show your state’s official limit on the result screen.',
+          why: 'Each State Government sets its own yearly income limit (Section 12(h)). If you don’t have an income certificate right now, a signed affidavit may be accepted (Section 13(2)).',
         },
         district: {
           title: 'Optional: Choose a state or office to pre-fill',
@@ -419,14 +419,14 @@ export const i18n = {
           why: 'अलग-अलग विवादों के लिए पारिवारिक न्यायालय, श्रम प्राधिकरण, उपभोक्ता आयोग या लोक अदालत जैसे मंच होते हैं। यह केवल डेस्क पर पूछने योग्य संदर्भ सुझाता है — विधिक सलाह नहीं।',
         },
         category: {
-          title: 'क्या धारा 12 की कोई सार्वजनिक श्रेणी लागू होती है?',
-          subtitle: 'विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 12 पर आधारित। निकटतम विकल्प चुनें या “नहीं बताना चाहते” चुनें।',
-          why: 'धारा 12 उन श्रेणियों को सूचीबद्ध करती है जिनके लिए निःशुल्क विधिक सेवा का प्रावधान है। दस्तावेजों की जांच और अंतिम निर्णय धारा 13(1) के अंतर्गत प्राधिकरण करता है।',
+          title: 'आपके बारे में — क्या इनमें से कोई बात आप पर लागू होती है?',
+          subtitle: 'यह सवाल केवल आपके बारे में है (जो निःशुल्क वकील चाहते हैं), उस व्यक्ति के बारे में नहीं जिसके खिलाफ मामला है। सबसे सही विकल्प चुनें या छोड़ दें।',
+          why: 'विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 12 के तहत इन समूहों के लोग निःशुल्क कानूनी सहायता मांग सकते हैं। अंतिम निर्णय आधिकारिक कार्यालय करता है (धारा 13(1))।',
         },
         income: {
-          title: 'आपकी आय सत्यापन स्थिति क्या है?',
-          subtitle: 'वार्षिक आय सीमा राज्य सरकार और न्यायालय के स्तर के अनुसार भिन्न होती है (धारा 12(ज))।',
-          why: 'धारा 12(ज) में राज्यों को अपनी आय सीमा तय करने का अधिकार दिया गया है। धारा 13(2) के अनुसार शपथ-पत्र स्वीकार किया जा सकता है।',
+          title: 'आपकी सालाना कमाई (वार्षिक आय) कितनी है?',
+          subtitle: 'कुछ मामलों में निःशुल्क सहायता आपकी सालाना आय पर निर्भर करती है। हर राज्य की सीमा अलग होती है — अगले पेज पर हम आपके राज्य की आधिकारिक सीमा दिखाएंगे।',
+          why: 'हर राज्य सरकार अपनी वार्षिक आय सीमा तय करती है (धारा 12(ज))। यदि अभी आय प्रमाण-पत्र नहीं है, तो एक शपथ-पत्र भी स्वीकार किया जा सकता है (धारा 13(2))।',
         },
         district: {
           title: 'वैकल्पिक: राज्य या कार्यालय पहले से चुनें',
