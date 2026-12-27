@@ -9,7 +9,7 @@
   "lang": "en-IN",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23222B30'/%3E%3Cpath d='M48 156V54a12 12 0 0 1 12-12h72a12 12 0 0 1 12 12v102' stroke='%23F7F4F2' stroke-width='11' stroke-linecap='round' fill='none'/%3E%3Cpath d='M76 156c0-32 13-50 38-72' stroke='%23E6644B' stroke-width='12' stroke-linecap='round' fill='none'/%3E%3Cpath d='M110 156c0-18 8-30 22-42' stroke='%23F68B75' stroke-width='9' stroke-linecap='round' fill='none' opacity='0.75'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='8' fill='%23222B30'/%3E%3Cpath d='M11.5 6.5L6.5 9.2 4.5 22.5h4.2l1-7.2v11.2h12.6V15.3l1 7.2h4.2L25.5 9.2l-5-2.7' stroke='%23F7F4F2' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11.5 6.5L16 14.5l4.5-8' stroke='%23F7F4F2' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15.1 10.6v4.7l-1.5 3.1M16.9 10.6v4.7l1.5 3.1' stroke='%23E6644B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any"
