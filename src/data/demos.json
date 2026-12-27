@@ -1,21 +1,21 @@
 [
   {
-    "id": "meera-verma",
-    "caseLabel": "Case 01",
-    "name": "Meera Verma",
+    "id": "sunita-devi",
+    "caseLabel": "Case A",
+    "name": "Sunita Devi",
     "shortTitle": {
-      "en": "Family maintenance dispute",
-      "hi": "पारिवारिक भरण-पोषण विवाद"
+      "en": "Family maintenance & Section 12(c) pathway",
+      "hi": "पारिवारिक भरण-पोषण एवं धारा 12(ग) मार्ग"
     },
     "officeLabel": {
-      "en": "Bhopal DLSA (Sample)",
-      "hi": "भोपाल डीएलएसए (नमूना)"
+      "en": "Bhopal DLSA",
+      "hi": "भोपाल डीएलएसए"
     },
     "summary": {
-      "en": "Category-based public pathway (woman — Section 12(c) criterion). Appears aligned — authority decides.",
-      "hi": "श्रेणी-आधारित सार्वजनिक मार्ग (महिला — धारा 12(ग) मानदंड)। प्रथम दृष्टया संरेखित — अंतिम निर्णय प्राधिकरण का।"
+      "en": "First-time applicant preparing photo ID, marriage proof, and intake questions for the Bhopal District Legal Services Authority desk.",
+      "hi": "भोपाल जिला विधिक सेवा प्राधिकरण डेस्क के लिए फोटो पहचान, विवाह प्रमाण और प्रश्न तैयार करती प्रथम बार आवेदिका।"
     },
-    "status": "aligned_authority",
+    "status": "aligned",
     "answers": {
       "situation": "family_maintenance",
       "category": "woman_child",
@@ -86,20 +86,20 @@
     ]
   },
   {
-    "id": "rohan-patel",
-    "caseLabel": "Case 02",
-    "name": "Rohan Patel",
+    "id": "ramesh-kumar",
+    "caseLabel": "Case B",
+    "name": "Ramesh Kumar",
     "shortTitle": {
-      "en": "Unpaid wages & rental deposit",
-      "hi": "बकाया वेतन और किराया जमानत राशि"
+      "en": "Unpaid wage dispute & income ceiling check",
+      "hi": "बकाया वेतन विवाद एवं आय सीमा जांच"
     },
     "officeLabel": {
-      "en": "Indore DLSA (Sample)",
-      "hi": "इंदौर डीएलएसए (नमूना)"
+      "en": "Indore DLSA",
+      "hi": "इंदौर डीएलएसए"
     },
     "summary": {
-      "en": "Income / workman verification pathway. Needs verification — confirm local criteria and documents.",
-      "hi": "आय / कामगार सत्यापन मार्ग। सत्यापन आवश्यक — स्थानीय मानदंड व दस्तावेज जांचें।"
+      "en": "Shows how NyayaPath flags state-specific Section 12(h) income thresholds for local authority verification without guessing.",
+      "hi": "दिखाता है कि न्यायपथ बिना अनुमान लगाए धारा 12(ज) की राज्य आय सीमाओं को स्थानीय सत्यापन हेतु कैसे चिह्नित करता है।"
     },
     "status": "needs_verification",
     "answers": {

@@ -17,16 +17,16 @@ export function StatusBadge({ status, lang = 'en', size = 'md' }) {
 
   return (
     <span
-      className={`inline-flex items-center font-semibold rounded-full border leading-snug ${sizing} ${
+      className={`inline-flex items-center font-semibold rounded-full border leading-snug whitespace-nowrap ${sizing} ${
         isVerify
           ? 'bg-caution-soft text-caution-ink border-caution-line'
-          : 'bg-accent-soft text-accent border-accent-line'
+          : 'status-badge-aligned bg-accent-soft text-accent border-accent-line'
       }`}
     >
       {isVerify ? (
         <AlertCircle className={`${size === 'sm' ? 'w-3.5 h-3.5' : 'w-4 h-4'} shrink-0 text-caution`} aria-hidden="true" />
       ) : (
-        <CheckCircle2 className={`${size === 'sm' ? 'w-3.5 h-3.5' : 'w-4 h-4'} shrink-0 text-accent`} aria-hidden="true" />
+        <CheckCircle2 className={`${size === 'sm' ? 'w-3.5 h-3.5' : 'w-4 h-4'} shrink-0`} aria-hidden="true" />
       )}
       <span>{label}</span>
     </span>

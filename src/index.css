@@ -111,6 +111,22 @@ html[data-theme="light"] .paper-surface {
   background-size: 24px 24px;
 }
 
+html[data-theme="light"] .status-badge-aligned {
+  background-color: #DC9750;
+  color: #1E2640;
+  border-color: rgba(137, 81, 14, 0.28);
+}
+
+html[data-theme="light"] .preview-checked-row {
+  background-color: rgba(220, 151, 80, 0.55);
+  border-color: rgba(137, 81, 14, 0.28);
+}
+
+html[data-theme="light"] .preview-checked-box {
+  background-color: #89510E;
+  color: #FFFFFF;
+}
+
 /* Unlayered Hindi overrides so Devanagari matras never overlap tight Tailwind leading-* utilities */
 html[data-lang="hi"] body {
   font-family: var(--font-devanagari);

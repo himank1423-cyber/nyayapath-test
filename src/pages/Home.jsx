@@ -106,14 +106,14 @@ export function Home({ lang, onLoadDemo }) {
                 />
                 {/* Foreground tactile preview card */}
                 <div className="relative rounded-2xl bg-surface border border-line shadow-editorial overflow-hidden transition-all duration-300 ease-out group-hover:-translate-y-1 group-hover:shadow-editorial-lift">
-                  <div className="h-1.5 bg-gradient-to-r from-accent via-accent to-pink" aria-hidden="true" />
+                  <div className="h-1.5 bg-gradient-to-r from-accent to-pink" aria-hidden="true" />
                   <div className="p-6 space-y-5">
                   <div className="flex items-center justify-between gap-2 pb-3.5 border-b border-line">
                     <span className="text-[0.74rem] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
                       {t.home.previewLabel}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 text-[0.76rem] font-medium text-accent">
-                      <span className="w-1.5 h-1.5 rounded-full bg-pink" aria-hidden="true" />
+                    <span className="inline-flex items-center gap-1.5 text-[0.76rem] font-medium text-pink">
+                      <span className="w-2 h-2 rounded-full bg-pink" aria-hidden="true" />
                       {t.home.previewSaved}
                     </span>
                   </div>
@@ -134,8 +134,8 @@ export function Home({ lang, onLoadDemo }) {
                   </div>
 
                   <div className="space-y-2.5 pt-1">
-                    <div className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-accent-soft/60 border border-accent-line/70">
-                      <span className="w-5 h-5 rounded-md bg-accent text-on-accent flex items-center justify-center shrink-0">
+                    <div className="preview-checked-row flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-accent-soft/60 border border-accent-line/70">
+                      <span className="preview-checked-box w-5 h-5 rounded-md bg-accent text-on-accent flex items-center justify-center shrink-0">
                         <Check className="w-3.5 h-3.5" aria-hidden="true" />
                       </span>
                       <span className="text-[0.86rem] text-ink-muted line-through decoration-ink-subtle/60">
@@ -277,7 +277,7 @@ export function Home({ lang, onLoadDemo }) {
             {t.home.flowHeading}
           </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
             {t.home.flowSteps.map((step, idx) => {
               const active = idx === activeFlowIdx
               return (
@@ -289,11 +289,11 @@ export function Home({ lang, onLoadDemo }) {
                   className={`text-left p-4 rounded-xl border transition-all duration-200 cursor-pointer ${
                     active
                       ? 'bg-surface border-accent shadow-editorial'
-                      : 'bg-canvas/70 border-line hover:border-line-strong'
+                      : 'bg-canvas/90 border-line hover:border-accent'
                   }`}
                 >
                   <span
-                    className={`inline-flex items-center justify-center w-6 h-6 rounded-full text-[0.76rem] font-bold tabular-nums mb-2.5 ${
+                    className={`inline-flex items-center justify-center w-7 h-7 rounded-full text-[0.76rem] font-bold tabular-nums mb-2.5 ${
                       active ? 'bg-accent text-on-accent' : 'bg-canvas-alt text-ink-muted border border-line'
                     }`}
                   >
@@ -307,7 +307,7 @@ export function Home({ lang, onLoadDemo }) {
             })}
           </div>
 
-          <div className="rounded-2xl bg-surface border border-line p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="rounded-2xl bg-surface border border-line p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-editorial">
             <p className="text-[0.98rem] text-ink-muted leading-relaxed max-w-2xl">
               <strong className="text-ink font-semibold mr-2">
                 {t.home.flowSteps[activeFlowIdx].num}. {t.home.flowSteps[activeFlowIdx].title}:
@@ -338,14 +338,14 @@ export function Home({ lang, onLoadDemo }) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 border-t border-b border-line divide-y md:divide-y-0 md:divide-x divide-line">
           <div className="py-8 md:pr-10 space-y-5">
-            <h3 className="font-serif text-[1.35rem] font-medium text-accent flex items-center gap-2">
+            <h3 className="font-serif text-[1.35rem] font-medium text-pink flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
               <span>{t.home.doesTitle}</span>
             </h3>
             <ul className="space-y-3.5">
               {t.home.doesList.map((line, i) => (
                 <li key={i} className="flex items-start gap-3 text-[0.94rem] text-ink leading-relaxed">
-                  <Check className="w-4 h-4 text-accent mt-1 shrink-0" aria-hidden="true" />
+                  <Check className="w-4 h-4 text-pink mt-1 shrink-0" aria-hidden="true" />
                   <span>{line}</span>
                 </li>
               ))}
