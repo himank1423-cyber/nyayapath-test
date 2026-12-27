@@ -23,6 +23,35 @@ export function Home({ lang, onLoadDemo }) {
   const t = i18n[lang]
   const navigate = useNavigate()
   const [activeFlowIdx, setActiveFlowIdx] = useState(0)
+  const [previewChecks, setPreviewChecks] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem('nyayapath_preview_checks_v1')
+      if (saved) {
+        const parsed = JSON.parse(saved)
+        if (parsed && typeof parsed === 'object') {
+          return {
+            photoId: Boolean(parsed.photoId),
+            timings: Boolean(parsed.timings),
+          }
+        }
+      }
+    } catch {
+      // safe fallback
+    }
+    return { photoId: true, timings: false }
+  })
+
+  const togglePreviewCheck = (key) => {
+    setPreviewChecks((prev) => {
+      const next = { ...prev, [key]: !prev[key] }
+      try {
+        window.localStorage.setItem('nyayapath_preview_checks_v1', JSON.stringify(next))
+      } catch {
+        // safe fallback
+      }
+      return next
+    })
+  }
 
   const handleLoadDemo = (demoId) => {
     onLoadDemo(demoId)
@@ -118,12 +147,22 @@ export function Home({ lang, onLoadDemo }) {
                     </span>
                   </div>
 
-                  {/* Mini 4-step dots */}
-                  <div className="flex items-center gap-2">
-                    <span className="h-1.5 flex-1 rounded-full bg-accent" />
-                    <span className="h-1.5 flex-1 rounded-full bg-accent" />
-                    <span className="h-1.5 flex-1 rounded-full bg-accent/40" />
-                    <span className="h-1.5 flex-1 rounded-full bg-canvas-alt border border-line" />
+                  {/* Mini 4-step progress segments */}
+                  <div className="flex items-center gap-2" aria-hidden="true">
+                    <span className="h-1.5 flex-1 rounded-full bg-accent transition-colors duration-200" />
+                    <span className="h-1.5 flex-1 rounded-full bg-accent transition-colors duration-200" />
+                    <span
+                      className={`h-1.5 flex-1 rounded-full transition-colors duration-200 ${
+                        previewChecks.photoId ? 'bg-accent' : 'bg-accent/35'
+                      }`}
+                    />
+                    <span
+                      className={`h-1.5 flex-1 rounded-full transition-colors duration-200 ${
+                        previewChecks.timings
+                          ? 'bg-accent'
+                          : 'bg-canvas-alt border border-line'
+                      }`}
+                    />
                   </div>
 
                   <div className="space-y-2.5">
@@ -134,21 +173,71 @@ export function Home({ lang, onLoadDemo }) {
                   </div>
 
                   <div className="space-y-2.5 pt-1">
-                    <div className="preview-checked-row flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-accent-soft/60 border border-accent-line/70">
-                      <span className="preview-checked-box w-5 h-5 rounded-md bg-accent text-on-accent flex items-center justify-center shrink-0">
-                        <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                    <button
+                      type="button"
+                      id="preview-check-photo-id"
+                      role="checkbox"
+                      aria-checked={previewChecks.photoId}
+                      onClick={() => togglePreviewCheck('photoId')}
+                      className={`w-full text-left flex items-center gap-3 px-3.5 py-2.5 rounded-xl border transition-all duration-200 cursor-pointer ${
+                        previewChecks.photoId
+                          ? 'preview-checked-row bg-accent-soft/60 border-accent-line/70'
+                          : 'bg-canvas border-line hover:border-line-strong'
+                      }`}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={`w-5 h-5 rounded-md flex items-center justify-center shrink-0 transition-all duration-200 ${
+                          previewChecks.photoId
+                            ? 'preview-checked-box bg-accent text-on-accent'
+                            : 'border border-line-strong bg-surface'
+                        }`}
+                      >
+                        {previewChecks.photoId && <Check className="w-3.5 h-3.5 animate-check-pop" />}
                       </span>
-                      <span className="text-[0.86rem] text-ink-muted line-through decoration-ink-subtle/60">
+                      <span
+                        className={`text-[0.86rem] transition-colors duration-200 ${
+                          previewChecks.photoId
+                            ? 'text-ink-muted line-through decoration-ink-subtle/60'
+                            : 'text-ink'
+                        }`}
+                      >
                         {t.home.previewCheckedItem}
                       </span>
-                    </div>
+                    </button>
 
-                    <div className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-canvas border border-line">
-                      <span className="w-5 h-5 rounded-md border border-line-strong bg-surface shrink-0" />
-                      <span className="text-[0.86rem] text-ink">
+                    <button
+                      type="button"
+                      id="preview-check-timings"
+                      role="checkbox"
+                      aria-checked={previewChecks.timings}
+                      onClick={() => togglePreviewCheck('timings')}
+                      className={`w-full text-left flex items-center gap-3 px-3.5 py-2.5 rounded-xl border transition-all duration-200 cursor-pointer ${
+                        previewChecks.timings
+                          ? 'preview-checked-row bg-accent-soft/60 border-accent-line/70'
+                          : 'bg-canvas border-line hover:border-line-strong'
+                      }`}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={`w-5 h-5 rounded-md flex items-center justify-center shrink-0 transition-all duration-200 ${
+                          previewChecks.timings
+                            ? 'preview-checked-box bg-accent text-on-accent'
+                            : 'border border-line-strong bg-surface'
+                        }`}
+                      >
+                        {previewChecks.timings && <Check className="w-3.5 h-3.5 animate-check-pop" />}
+                      </span>
+                      <span
+                        className={`text-[0.86rem] transition-colors duration-200 ${
+                          previewChecks.timings
+                            ? 'text-ink-muted line-through decoration-ink-subtle/60'
+                            : 'text-ink'
+                        }`}
+                      >
                         {t.home.previewPendingItem}
                       </span>
-                    </div>
+                    </button>
                   </div>
 
                   <div className="pt-3 border-t border-line flex items-center justify-between text-[0.8rem] text-ink-subtle tabular-nums">

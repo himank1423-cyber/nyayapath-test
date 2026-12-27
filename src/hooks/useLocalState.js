@@ -268,6 +268,7 @@ export function useLocalState() {
   const clearAll = useCallback(() => {
     try {
       window.localStorage.removeItem(STORAGE_KEY)
+      window.localStorage.removeItem('nyayapath_preview_checks_v1')
     } catch {
       // ignore
     }
