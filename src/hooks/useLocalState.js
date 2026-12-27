@@ -94,7 +94,7 @@ export function useLocalState() {
     document.documentElement.setAttribute('data-theme', activeTheme)
     const metaTheme = document.querySelector('meta[name="theme-color"]')
     if (metaTheme) {
-      metaTheme.setAttribute('content', activeTheme === 'light' ? '#173B66' : '#222B30')
+      metaTheme.setAttribute('content', activeTheme === 'light' ? '#1E2640' : '#222B30')
     }
   }, [state.theme])
 

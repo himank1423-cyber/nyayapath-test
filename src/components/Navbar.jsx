@@ -116,7 +116,7 @@ export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
             id="theme-toggle-btn"
             onClick={onToggleTheme}
             aria-label={isLight ? 'Switch to dark mode' : 'Switch to bright mode'}
-            title={isLight ? 'Switch to dark mode (Charcoal & Coral)' : 'Switch to bright mode (Ivory & Navy)'}
+            title={isLight ? 'Switch to dark mode (Charcoal & Coral)' : 'Switch to bright mode (Parchment & Navy)'}
             className="w-9 h-9 inline-flex items-center justify-center rounded-full bg-surface border border-line hover:border-accent-line hover:bg-accent-soft text-ink transition-colors duration-200 cursor-pointer"
           >
             {isLight ? (
@@ -128,10 +128,10 @@ export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
 
           <a
             href="tel:15100"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border border-line hover:border-accent-line hover:bg-accent-soft text-ink text-[0.84rem] font-semibold tabular-nums transition-colors duration-200 whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-accent hover:bg-accent-hover text-on-accent text-[0.84rem] font-semibold tabular-nums transition-colors duration-200 whitespace-nowrap"
           >
-            <Phone className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
-            <span>15100</span>
+            <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>{t.nav.call}</span>
           </a>
         </div>
 
