@@ -61,12 +61,12 @@ const ICONS = {
   Info,
 }
 
-function TileOption({ selected, onClick, icon, title, helper, tag }) {
+function TileOption({ selected, onClick, icon, title, helper, tag, multi = false }) {
   const Icon = ICONS[icon] || HelpCircle
   return (
     <button
       type="button"
-      role="radio"
+      role={multi ? 'checkbox' : 'radio'}
       aria-checked={selected}
       onClick={onClick}
       className={`w-full text-left p-4 sm:p-5 rounded-xl border transition-all duration-200 flex items-start gap-4 cursor-pointer min-h-[72px] ${
@@ -103,7 +103,7 @@ function TileOption({ selected, onClick, icon, title, helper, tag }) {
 
       <span
         aria-hidden="true"
-        className={`w-6 h-6 rounded-full border flex items-center justify-center shrink-0 mt-1 transition-all ${
+        className={`w-6 h-6 ${multi ? 'rounded-md' : 'rounded-full'} border flex items-center justify-center shrink-0 mt-1 transition-all ${
           selected
             ? 'bg-accent border-accent text-on-accent'
             : 'border-line-strong bg-surface'
@@ -136,14 +136,36 @@ export function Eligibility({
     })
   }
 
+  const selectedCategoryIds = Array.isArray(answers.categories) && answers.categories.length > 0
+    ? answers.categories
+    : answers.category
+      ? [answers.category]
+      : []
+
+  const toggleCategory = (id) => {
+    let next
+    if (id === 'prefer_not_say') {
+      next = selectedCategoryIds.includes('prefer_not_say') ? [] : ['prefer_not_say']
+    } else {
+      const withoutSkip = selectedCategoryIds.filter((x) => x !== 'prefer_not_say')
+      next = withoutSkip.includes(id)
+        ? withoutSkip.filter((x) => x !== id)
+        : [...withoutSkip, id]
+    }
+    onUpdateAnswer('categories', next)
+    onUpdateAnswer('category', next[0] || '')
+  }
+
   const selectedSituation = pathwaysData.situations.find((s) => s.id === answers.situation)
-  const selectedCategory = pathwaysData.categories.find((c) => c.id === answers.category)
+  const selectedCategories = pathwaysData.categories.filter((c) => selectedCategoryIds.includes(c.id))
   const selectedIncome = pathwaysData.incomeOptions.find((o) => o.id === answers.income)
   const selectedDistrict = districtsData.find((d) => d.id === answers.districtId)
+  const stateCeilingMatch =
+    stateCeilings.states.find((s) => s.state === answers.state) || null
 
   const canProceed =
     (step === 1 && Boolean(answers.situation)) ||
-    (step === 2 && Boolean(answers.category)) ||
+    (step === 2 && selectedCategoryIds.length > 0) ||
     (step === 3 && Boolean(answers.income)) ||
     step === 4
 
@@ -185,9 +207,12 @@ export function Eligibility({
       filled: Boolean(selectedSituation),
     },
     {
-      label: lang === 'hi' ? 'धारा 12 श्रेणी' : 'Section 12 Category',
-      value: selectedCategory ? tText(selectedCategory.label, lang) : t.eligibility.notSelected,
-      filled: Boolean(selectedCategory),
+      label: lang === 'hi' ? 'आपके बारे में' : 'About You (S.12)',
+      value:
+        selectedCategories.length > 0
+          ? selectedCategories.map((c) => tText(c.label, lang)).join(', ')
+          : t.eligibility.notSelected,
+      filled: selectedCategories.length > 0,
     },
     {
       label: lang === 'hi' ? 'आय संदर्भ' : 'Income Context',
@@ -332,33 +357,95 @@ export function Eligibility({
               )}
 
               {step === 2 && (
-                <div role="radiogroup" aria-label={t.eligibility.steps.category.title} className="space-y-3">
-                  {pathwaysData.categories.map((item) => (
-                    <TileOption
-                      key={item.id}
-                      selected={answers.category === item.id}
-                      onClick={() => onUpdateAnswer('category', item.id)}
-                      icon={item.icon}
-                      title={tText(item.label, lang)}
-                      helper={tText(item.helper, lang)}
-                      tag={item.sectionClause}
-                    />
-                  ))}
+                <div className="space-y-3">
+                  <p className="inline-flex items-center px-3 py-1 rounded-full bg-accent-soft border border-accent-line text-[0.78rem] font-semibold text-accent">
+                    {lang === 'hi'
+                      ? 'आप एक से अधिक विकल्प चुन सकते हैं'
+                      : 'You can pick more than one option'}
+                  </p>
+                  <div role="group" aria-label={t.eligibility.steps.category.title} className="space-y-3">
+                    {pathwaysData.categories.map((item) => (
+                      <TileOption
+                        key={item.id}
+                        multi
+                        selected={selectedCategoryIds.includes(item.id)}
+                        onClick={() => toggleCategory(item.id)}
+                        icon={item.icon}
+                        title={tText(item.label, lang)}
+                        helper={tText(item.helper, lang)}
+                        tag={item.sectionClause}
+                      />
+                    ))}
+                  </div>
                 </div>
               )}
 
               {step === 3 && (
-                <div role="radiogroup" aria-label={t.eligibility.steps.income.title} className="space-y-3">
-                  {pathwaysData.incomeOptions.map((item) => (
-                    <TileOption
-                      key={item.id}
-                      selected={answers.income === item.id}
-                      onClick={() => onUpdateAnswer('income', item.id)}
-                      icon={item.icon}
-                      title={tText(item.label, lang)}
-                      helper={tText(item.helper, lang)}
-                    />
-                  ))}
+                <div className="space-y-4">
+                  {/* Live State Income Ceiling Reference Box */}
+                  <div className="rounded-2xl bg-accent-soft border border-accent-line p-5 space-y-3">
+                    <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                      <div className="space-y-1 flex-1">
+                        <label htmlFor="income-state-select" className="block text-[0.74rem] font-semibold uppercase tracking-[0.07em] text-accent">
+                          {lang === 'hi'
+                            ? 'अपने राज्य की आधिकारिक वार्षिक आय सीमा देखें'
+                            : 'Official yearly income limit for your state'}
+                        </label>
+                        <select
+                          id="income-state-select"
+                          value={answers.state}
+                          onChange={(e) => onUpdateAnswer('state', e.target.value)}
+                          className="w-full sm:w-auto min-w-[220px] min-h-[42px] px-3 rounded-xl bg-surface border border-line text-ink text-[0.92rem] font-medium"
+                        >
+                          {stateCeilings.states.map((s) => (
+                            <option key={s.state} value={s.state}>
+                              {s.state}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+
+                      <div className="sm:text-right shrink-0">
+                        <span className="block text-[0.72rem] font-semibold uppercase tracking-[0.06em] text-ink-subtle">
+                          {lang === 'hi' ? 'सालाना सीमा (धारा 12(ज))' : 'Yearly limit (u/s 12(h))'}
+                        </span>
+                        <span className="font-serif text-[1.45rem] font-medium text-ink tabular-nums">
+                          {stateCeilingMatch ? stateCeilingMatch.limit : stateCeilings.supremeCourtLimit}
+                        </span>
+                      </div>
+                    </div>
+                    <p className="text-[0.8rem] text-ink-muted leading-snug">
+                      {lang === 'hi'
+                        ? `स्रोत: nalsa.gov.in · सर्वोच्च न्यायालय मामलों के लिए सीमा: ${stateCeilings.supremeCourtLimit}। अंतिम पुष्टि स्थानीय कार्यालय करेगा।`
+                        : `Source: nalsa.gov.in · Supreme Court cases limit: ${stateCeilings.supremeCourtLimit}. Final verification is done by the local office.`}
+                    </p>
+                  </div>
+
+                  <div role="radiogroup" aria-label={t.eligibility.steps.income.title} className="space-y-3">
+                    {pathwaysData.incomeOptions.map((item) => {
+                      const limitLabel = stateCeilingMatch?.limit || ''
+                      const title =
+                        item.id === 'below_threshold_verify' && limitLabel
+                          ? lang === 'hi'
+                            ? `मेरी सालाना आय ${limitLabel} से कम है`
+                            : `My yearly income is below ${limitLabel}`
+                          : item.id === 'above_or_unsure' && limitLabel
+                            ? lang === 'hi'
+                              ? `मेरी आय ${limitLabel} से अधिक हो सकती है / पक्का नहीं है`
+                              : `My income may be above ${limitLabel} / unsure`
+                            : tText(item.label, lang)
+                      return (
+                        <TileOption
+                          key={item.id}
+                          selected={answers.income === item.id}
+                          onClick={() => onUpdateAnswer('income', item.id)}
+                          icon={item.icon}
+                          title={title}
+                          helper={tText(item.helper, lang)}
+                        />
+                      )
+                    })}
+                  </div>
                 </div>
               )}
 

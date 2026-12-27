@@ -18,6 +18,7 @@ export const INITIAL_STATE = {
   answers: {
     situation: '',
     category: '',
+    categories: [],
     income: '',
     state: 'Madhya Pradesh',
     districtId: '',
@@ -29,19 +30,28 @@ export const INITIAL_STATE = {
   customCounter: 1,
 }
 
+function normalizeCategories(ans = {}) {
+  if (Array.isArray(ans.categories) && ans.categories.length > 0) {
+    return ans.categories
+  }
+  return ans.category ? [ans.category] : []
+}
+
 function readStoredState() {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY)
     if (!raw) return INITIAL_STATE
     const parsed = JSON.parse(raw)
     if (!parsed || typeof parsed !== 'object') return INITIAL_STATE
+    const mergedAnswers = {
+      ...INITIAL_STATE.answers,
+      ...(parsed.answers || {}),
+    }
+    mergedAnswers.categories = normalizeCategories(mergedAnswers)
     return {
       ...INITIAL_STATE,
       ...parsed,
-      answers: {
-        ...INITIAL_STATE.answers,
-        ...(parsed.answers || {}),
-      },
+      answers: mergedAnswers,
       checklist: Array.isArray(parsed.checklist) && parsed.checklist.length > 0
         ? parsed.checklist
         : createInitialChecklist(),
@@ -60,14 +70,19 @@ export function deriveStatus(answers) {
     'in_custody',
     'disaster_trafficking',
   ])
+  const selected = normalizeCategories(answers)
 
-  if (answers.category === 'woman_child') {
+  if (selected.includes('woman_child')) {
     return 'aligned_authority'
   }
-  if (answers.category === 'industrial_workman' && answers.income === 'below_threshold_verify') {
+  if (
+    selected.length === 1 &&
+    selected[0] === 'industrial_workman' &&
+    answers.income === 'below_threshold_verify'
+  ) {
     return 'needs_verification'
   }
-  if (publicCategories.has(answers.category)) {
+  if (selected.some((id) => publicCategories.has(id))) {
     return 'aligned'
   }
   return 'needs_verification'

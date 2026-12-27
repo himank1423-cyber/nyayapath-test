@@ -32,8 +32,15 @@ export function Referral({
     districtsData.find((d) => d.id === state.selectedDistrictId) || null
   const selectedSituation =
     pathwaysData.situations.find((s) => s.id === state.answers.situation) || null
-  const selectedCategory =
-    pathwaysData.categories.find((c) => c.id === state.answers.category) || null
+  const selectedCategoryIds =
+    Array.isArray(state.answers.categories) && state.answers.categories.length > 0
+      ? state.answers.categories
+      : state.answers.category
+        ? [state.answers.category]
+        : []
+  const selectedCategories = pathwaysData.categories.filter((c) =>
+    selectedCategoryIds.includes(c.id)
+  )
 
   const visibleItems = state.checklist.filter((i) => !i.hidden)
   const readyItems = visibleItems.filter((i) => i.checked)
@@ -54,8 +61,10 @@ export function Referral({
 
   const pathwayText = activeDemo
     ? tText(activeDemo.pathwayNote, lang)
-    : selectedCategory
-      ? `${tText(selectedCategory.label, lang)} (${selectedCategory.sectionClause})`
+    : selectedCategories.length > 0
+      ? selectedCategories
+          .map((c) => `${tText(c.label, lang)} (${c.sectionClause})`)
+          .join(' · ')
       : t.eligibility.notSelected
 
   const buildSummaryText = () => {
