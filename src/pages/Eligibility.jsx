@@ -2,25 +2,32 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   Accessibility,
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   BookOpen,
   Briefcase,
+  Building2,
   Check,
   ChevronDown,
   ClipboardCheck,
+  ExternalLink,
   FileText,
   HeartHandshake,
   HelpCircle,
   Home as HomeIcon,
   Info,
+  Landmark,
   LifeBuoy,
   Lock,
   MinusCircle,
+  Phone,
   RotateCcw,
+  Scale,
   Search,
   Shield,
   ShoppingBag,
+  Smartphone,
   Users,
   Wrench,
 } from 'lucide-react'
@@ -28,10 +35,13 @@ import pathwaysData from '../data/pathways.json'
 import districtsData from '../data/districts.json'
 import statutes from '../data/statutes.json'
 import stateCeilings from '../data/stateCeilings.json'
+import processGuides from '../data/processGuides.json'
 import { i18n, tText } from '../data/i18n'
 import { StatusBadge } from '../components/StatusBadge'
 
 const ICONS = {
+  Landmark,
+  Smartphone,
   Users,
   Briefcase,
   Home: HomeIcon,
@@ -276,18 +286,48 @@ export function Eligibility({
 
               {/* Step Content */}
               {step === 1 && (
-                <div role="radiogroup" aria-label={t.eligibility.steps.situation.title} className="space-y-3">
-                  {pathwaysData.situations.map((item) => (
-                    <TileOption
-                      key={item.id}
-                      selected={answers.situation === item.id}
-                      onClick={() => onUpdateAnswer('situation', item.id)}
-                      icon={item.icon}
-                      title={tText(item.label, lang)}
-                      helper={tText(item.helper, lang)}
-                      tag={item.statuteTag}
-                    />
-                  ))}
+                <div className="space-y-4">
+                  <div role="radiogroup" aria-label={t.eligibility.steps.situation.title} className="space-y-3">
+                    {pathwaysData.situations.map((item) => (
+                      <TileOption
+                        key={item.id}
+                        selected={answers.situation === item.id}
+                        onClick={() => onUpdateAnswer('situation', item.id)}
+                        icon={item.icon}
+                        title={tText(item.label, lang)}
+                        helper={tText(item.helper, lang)}
+                        tag={item.statuteTag}
+                      />
+                    ))}
+                  </div>
+
+                  {answers.situation && processGuides[answers.situation]?.subOptions && (
+                    <div className="rounded-xl bg-canvas-alt border border-line p-4 space-y-2.5 animate-fade-in">
+                      <p className="text-[0.8rem] font-semibold text-ink">
+                        {lang === 'hi' ? 'अपनी समस्या को और स्पष्ट चुनें (वैकल्पिक):' : 'Pick the closest specific issue (optional):'}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {processGuides[answers.situation].subOptions.map((sub) => {
+                          const active = answers.subIssue === sub.id
+                          return (
+                            <button
+                              key={sub.id}
+                              type="button"
+                              onClick={() => onUpdateAnswer('subIssue', active ? '' : sub.id)}
+                              aria-pressed={active}
+                              className={`min-h-[38px] px-3.5 rounded-full text-[0.83rem] font-medium border transition-colors cursor-pointer ${
+                                active
+                                  ? 'bg-accent text-on-accent border-accent'
+                                  : 'bg-surface text-ink-muted border-line hover:border-accent'
+                              }`}
+                            >
+                              {tText(sub, lang)}
+                            </button>
+                          )
+                        })}
+                      </div>
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -488,6 +528,161 @@ export function Eligibility({
                     ))}
                   </ul>
                 </div>
+              </div>
+
+              {/* Tailored Step-by-Step Process Guide */}
+              {(() => {
+                const guide = processGuides[answers.situation] || processGuides.other
+                return (
+                  <div className="rounded-2xl bg-surface border border-line shadow-editorial overflow-hidden">
+                    <div className="p-6 border-b border-line flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                      <div>
+                        <p className="text-[0.74rem] font-semibold uppercase tracking-[0.08em] text-pink">
+                          {lang === 'hi' ? 'सरल चरण-दर-चरण प्रक्रिया' : 'Simple Step-by-Step Process'}
+                        </p>
+                        <h2 className="font-serif text-[1.35rem] font-medium text-ink">
+                          {lang === 'hi' ? 'आवेदन कैसे करें और अगला कदम क्या है' : 'How to apply & what to follow next'}
+                        </h2>
+                      </div>
+                      <span className="inline-flex items-center gap-1.5 text-[0.8rem] text-ink-subtle font-medium">
+                        <Building2 className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />
+                        <span>{selectedSituation ? tText(selectedSituation.label, lang) : (lang === 'hi' ? 'सामान्य मार्ग' : 'General Pathway')}</span>
+                      </span>
+                    </div>
+
+                    <div className="p-6 space-y-5">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div className="p-4 rounded-xl bg-canvas border border-line space-y-1">
+                          <span className="text-[0.72rem] font-semibold uppercase tracking-[0.06em] text-ink-subtle block">
+                            {lang === 'hi' ? 'पहले कहां जाएं' : 'Where to go first'}
+                          </span>
+                          <p className="text-[0.88rem] text-ink leading-snug">
+                            {tText(guide.firstOffice, lang)}
+                          </p>
+                        </div>
+                        <div className="p-4 rounded-xl bg-canvas border border-line space-y-1">
+                          <span className="text-[0.72rem] font-semibold uppercase tracking-[0.06em] text-ink-subtle block">
+                            {lang === 'hi' ? 'संबंधित मंच / न्यायालय' : 'Typical forum'}
+                          </span>
+                          <p className="text-[0.88rem] text-ink leading-snug">
+                            {tText(guide.typicalForum, lang)}
+                          </p>
+                        </div>
+                      </div>
+
+                      <ol className="space-y-3.5">
+                        {guide.steps.map((s, idx) => (
+                          <li key={idx} className="flex items-start gap-3.5">
+                            <span className="w-7 h-7 rounded-full bg-accent text-on-accent text-[0.8rem] font-bold flex items-center justify-center shrink-0 mt-0.5 tabular-nums">
+                              {idx + 1}
+                            </span>
+                            <div className="space-y-0.5">
+                              <h3 className="font-sans text-[0.95rem] font-semibold text-ink">
+                                {tText(s.title, lang)}
+                              </h3>
+                              <p className="text-[0.87rem] text-ink-muted leading-relaxed">
+                                {tText(s.detail, lang)}
+                              </p>
+                            </div>
+                          </li>
+                        ))}
+                      </ol>
+
+                      <div className="rounded-xl bg-caution-soft border border-caution-line p-4 flex items-start gap-2.5 text-[0.84rem] text-caution-ink leading-relaxed">
+                        <AlertTriangle className="w-4 h-4 text-caution shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>{tText(guide.urgentNote, lang)}</span>
+                      </div>
+                    </div>
+                  </div>
+                )
+              })()}
+
+              {/* Direct District Legal Aid Office & Free Lawyer Contact Card */}
+              {(() => {
+                const office =
+                  selectedDistrict ||
+                  districtsData.find((d) => d.state === answers.state && !d.isSample) ||
+                  districtsData.find((d) => d.id === 'helpline-15100') ||
+                  districtsData[0]
+                return (
+                  <div className="rounded-2xl bg-surface border border-accent-line shadow-editorial p-6 space-y-4">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="space-y-1">
+                        <p className="text-[0.74rem] font-semibold uppercase tracking-[0.08em] text-accent">
+                          {lang === 'hi' ? 'निःशुल्क अधिवक्ता हेतु जिला कार्यालय संपर्क' : 'Where to Apply for a Free Panel Lawyer'}
+                        </p>
+                        <h2 className="font-serif text-[1.32rem] font-medium text-ink leading-snug">
+                          {tText(office.name, lang)}
+                        </h2>
+                        <p className="text-[0.84rem] text-ink-muted">
+                          {tText(office.verificationNote, lang)} ({office.lastVerified})
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-2 shrink-0">
+                        <a
+                          href={office.phoneHref || 'tel:15100'}
+                          className="inline-flex items-center gap-2 min-h-[44px] px-4 rounded-xl bg-accent hover:bg-accent-hover text-on-accent font-semibold text-[0.9rem] tabular-nums transition-colors"
+                        >
+                          <Phone className="w-4 h-4" aria-hidden="true" />
+                          <span>{office.phone || '15100'}</span>
+                        </a>
+                        <a
+                          href={office.portalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-xl bg-canvas border border-line hover:border-accent text-ink font-semibold text-[0.86rem] transition-colors"
+                        >
+                          <span>{office.portalLabel}</span>
+                          <ExternalLink className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                )
+              })()}
+
+              {/* Public Interest Litigation (PIL) Constitutional Path Card */}
+              <div className="rounded-2xl bg-canvas-alt border border-line p-6 space-y-3">
+                <div className="flex items-center gap-2 text-[0.76rem] font-semibold uppercase tracking-[0.07em] text-pink">
+                  <Scale className="w-4 h-4" aria-hidden="true" />
+                  <span>
+                    {lang === 'hi'
+                      ? 'जनहित याचिका (PIL) — संवैधानिक जानकारी'
+                      : 'Public Interest Litigation (PIL) — Constitutional Info'}
+                  </span>
+                </div>
+                <p className="text-[0.9rem] text-ink-muted leading-relaxed">
+                  {lang === 'hi'
+                    ? 'PIL सामान्यतः व्यक्तिगत विवाद के बजाय बड़े जन-समूह या समुदाय के अधिकारों से जुड़े मामलों के लिए होती है:'
+                    : 'PILs apply to matters affecting a wider public or vulnerable group — not usually private single-party disputes:'}
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[0.86rem]">
+                  <div className="p-3.5 rounded-xl bg-surface border border-line">
+                    <span className="font-semibold text-ink block">
+                      {lang === 'hi' ? 'उच्च न्यायालय — अनुच्छेद 226' : 'High Court — Article 226'}
+                    </span>
+                    <span className="text-ink-muted">
+                      {lang === 'hi'
+                        ? 'मौलिक व कानूनी अधिकारों की रक्षा हेतु रिट याचिका।'
+                        : 'Writ petition for enforcement of fundamental & legal rights.'}
+                    </span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-surface border border-line">
+                    <span className="font-semibold text-ink block">
+                      {lang === 'hi' ? 'सर्वोच्च न्यायालय — अनुच्छेद 32' : 'Supreme Court — Article 32'}
+                    </span>
+                    <span className="text-ink-muted">
+                      {lang === 'hi'
+                        ? 'मौलिक अधिकारों के उल्लंघन पर सीधे संवैधानिक उपचार।'
+                        : 'Constitutional remedy for violations of fundamental rights.'}
+                    </span>
+                  </div>
+                </div>
+                <p className="text-[0.82rem] text-ink-subtle leading-relaxed">
+                  {lang === 'hi'
+                    ? 'नोट: आपका DLSA/SLSA पैनल अधिवक्ता जांचकर बताएगा कि व्यक्तिगत वाद, लोक अदालत या सामाजिक कार्य मुकदमेबाजी (PIL) में से क्या उपयुक्त है।'
+                    : 'Note: A DLSA/SLSA panel advocate can confirm whether a private suit, Lok Adalat, or Social Action Litigation (PIL) fits your matter.'}
+                </p>
               </div>
 
               {/* CTAs */}

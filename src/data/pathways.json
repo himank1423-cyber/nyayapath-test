@@ -1,6 +1,26 @@
 {
   "situations": [
     {
+      "id": "land_property",
+      "icon": "Landmark",
+      "label": { "en": "Land / property encroachment", "hi": "भूमि / संपत्ति अतिक्रमण व कब्जा" },
+      "helper": {
+        "en": "Unlawful occupation by a landlord/neighbour, boundary dispute, mutation, or loss of possession.",
+        "hi": "बड़े जमींदार/पड़ोसी द्वारा अवैध कब्जा, सीमा विवाद, नामांतरण या भूमि पर अधिकार से जुड़े मामले।"
+      },
+      "statuteTag": "Specific Relief Act S.5–6 · TPA 1882"
+    },
+    {
+      "id": "cyber_fraud",
+      "icon": "Smartphone",
+      "label": { "en": "Cyber fraud / online scam", "hi": "साइबर फ्रॉड / ऑनलाइन ठगी" },
+      "helper": {
+        "en": "UPI or bank scam, fake job/loan app, hacked account, or online harassment.",
+        "hi": "UPI या बैंक ठगी, फर्जी लोन/जॉब ऐप, हैक खाता या ऑनलाइन उत्पीड़न।"
+      },
+      "statuteTag": "IT Act, 2000 · Helpline 1930"
+    },
+    {
       "id": "family_maintenance",
       "icon": "Users",
       "label": { "en": "Family / maintenance", "hi": "पारिवारिक / भरण-पोषण" },

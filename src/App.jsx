@@ -83,7 +83,16 @@ function AppShell() {
         <Routes>
           <Route
             path="/"
-            element={<Home lang={state.lang} onLoadDemo={loadDemo} />}
+            element={
+              <Home
+                lang={state.lang}
+                onLoadDemo={loadDemo}
+                onSelectIssue={(id) => {
+                  updateAnswer('situation', id)
+                  updateAnswer('subIssue', '')
+                }}
+              />
+            }
           />
           <Route
             path="/eligibility"

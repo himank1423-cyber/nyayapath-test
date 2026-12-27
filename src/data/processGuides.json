@@ -1,0 +1,352 @@
+{
+  "cyber_fraud": {
+    "firstOffice": {
+      "en": "Call National Cyber Crime Helpline 1930 immediately (for money loss) or report at cybercrime.gov.in — plus your local DLSA / TLSC for free legal aid.",
+      "hi": "पैसों की ठगी में तुरंत राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर रिपोर्ट करें — साथ ही निःशुल्क सहायता हेतु स्थानीय DLSA/TLSC।"
+    },
+    "typicalForum": {
+      "en": "Cyber Crime Cell / Police Station, Bank Grievance Ombudsman, or Magistrate / Civil Court (IT Act, 2000 & BNSS).",
+      "hi": "साइबर क्राइम सेल / थाना, बैंक लोकपाल, या मजिस्ट्रेट / दीवानी न्यायालय (आईटी अधिनियम, 2000 एवं BNSS)।"
+    },
+    "urgentNote": {
+      "en": "Act fast on bank/UPI fraud: call 1930 right away to freeze disputed transfers before approaching your bank and cyber cell. Never share OTPs or remote-access apps.",
+      "hi": "बैंक/UPI ठगी में समय कीमती है: तुरंत 1930 पर कॉल करें ताकि संदिग्ध राशि रोकी जा सके। किसी से OTP या स्क्रीन-शेयरिंग ऐप साझा न करें।"
+    },
+    "subOptions": [
+      { "id": "upi_bank", "en": "UPI / bank account fraud", "hi": "UPI / बैंक खाते से ठगी" },
+      { "id": "fake_app", "en": "Fake job / loan / investment app", "hi": "फर्जी जॉब / लोन / निवेश ऐप" },
+      { "id": "account_hack", "en": "Hacked phone / social media", "hi": "फोन / सोशल मीडिया हैक" },
+      { "id": "harassment", "en": "Online threat or harassment", "hi": "ऑनलाइन धमकी या उत्पीड़न" }
+    ],
+    "steps": [
+      {
+        "title": { "en": "Report immediately on 1930 & cybercrime.gov.in", "hi": "तुरंत 1930 व cybercrime.gov.in पर शिकायत दर्ज करें" },
+        "detail": {
+          "en": "Save the acknowledgement number, exact transaction ID/UTR, date, time, and screenshots without deleting chats.",
+          "hi": "पावती संख्या, लेनदेन ID/UTR, तिथि, समय और चैट के स्क्रीनशॉट सुरक्षित रखें — संदेश न हटाएं।"
+        }
+      },
+      {
+        "title": { "en": "Alert your bank in writing", "hi": "अपने बैंक को लिखित सूचना दें" },
+        "detail": {
+          "en": "Block compromised cards/UPI IDs and get a written complaint reference number from the branch or official app.",
+          "hi": "प्रभावित कार्ड/UPI बंद कराएं और बैंक से लिखित शिकायत संदर्भ संख्या लें।"
+        }
+      },
+      {
+        "title": { "en": "Visit DLSA / TLSC if you need free legal counsel", "hi": "निःशुल्क अधिवक्ता हेतु DLSA / TLSC जाएं" },
+        "detail": {
+          "en": "Bring your 1930 acknowledgement copy and bank reply. Ask about Section 12 eligibility or state income threshold.",
+          "hi": "1930 पावती और बैंक उत्तर की प्रति साथ ले जाएं और धारा 12 या राज्य आय सीमा की पुष्टि करें।"
+        }
+      }
+    ]
+  },
+  "land_property": {
+    "firstOffice": {
+      "en": "Taluk Legal Services Committee (TLSC) or District Legal Services Authority (DLSA) front office — plus local Revenue Officer (Tehsildar / Patwari) for land record copies.",
+      "hi": "तालुक विधिक सेवा समिति (TLSC) या जिला विधिक सेवा प्राधिकरण (DLSA) फ्रंट ऑफिस — साथ ही भूमि रिकॉर्ड प्रतियों हेतु स्थानीय राजस्व अधिकारी (तहसीलदार / पटवारी)।"
+    },
+    "typicalForum": {
+      "en": "Revenue Court (boundary/mutation), Civil Court (title/possession recovery under Specific Relief Act S.5–6), or Lok Adalat for amicable settlement.",
+      "hi": "राजस्व न्यायालय (सीमांकन/नामांतरण), दीवानी न्यायालय (विशिष्ट अनुतोष अधिनियम धारा 5–6 के तहत कब्जा बहाली), या आपसी समझौते हेतु लोक अदालत।"
+    },
+    "urgentNote": {
+      "en": "Do not take matters into your own hands. If there is immediate threat or force, contact local Police / 112 and record a written complaint receipt, then visit DLSA/TLSC with that copy.",
+      "hi": "कानून अपने हाथ में न लें। यदि तत्काल बल प्रयोग या खतरा हो, तो स्थानीय पुलिस / 112 से संपर्क कर लिखित शिकायत की पावती लें और उसकी प्रति के साथ DLSA/TLSC जाएं।"
+    },
+    "subOptions": [
+      { "id": "encroachment", "en": "Someone grabbed my land", "hi": "किसी ने मेरी जमीन पर कब्जा कर लिया" },
+      { "id": "boundary", "en": "Boundary / measurement dispute", "hi": "सीमा या नाप-जोख का विवाद" },
+      { "id": "fake_doc", "en": "Fake registry / mutation issue", "hi": "फर्जी रजिस्ट्री या नामांतरण" },
+      { "id": "family_share", "en": "Ancestral / family share dispute", "hi": "पैतृक या पारिवारिक हिस्सा विवाद" }
+    ],
+    "steps": [
+      {
+        "title": { "en": "Collect basic land & possession records", "hi": "बुनियादी भूमि और कब्जे के रिकॉर्ड एकत्र करें" },
+        "detail": {
+          "en": "Gather copies of Khasra/Khatauni, mutation record, sale deed/patta, land-tax receipts, photos, or any written notices. Missing a paper should not stop your first inquiry.",
+          "hi": "खसरा/खतौनी, नामांतरण रिकॉर्ड, विक्रय पत्र/पट्टा, लगान रसीद, फोटो या पूर्व नोटिस की प्रतियां जुटाएं। कोई कागज कम होने पर भी पहली पूछताछ की जा सकती है।"
+        }
+      },
+      {
+        "title": { "en": "Apply for free legal aid at TLSC / DLSA (or 15100)", "hi": "TLSC / DLSA (या 15100) पर निःशुल्क विधिक सहायता हेतु आवेदन करें" },
+        "detail": {
+          "en": "Submit a free written application offline at the District Court front office, online on nalsa.gov.in, or orally to a Para-Legal Volunteer (PLV). There is zero application fee.",
+          "hi": "जिला न्यायालय के फ्रंट ऑफिस में, nalsa.gov.in पर ऑनलाइन या पैरा-लीगल वालंटियर (PLV) के माध्यम से मौखिक/लिखित आवेदन दें। कोई शुल्क नहीं है।"
+        }
+      },
+      {
+        "title": { "en": "Eligibility scrutiny & panel lawyer assignment", "hi": "पात्रता जांच और पैनल अधिवक्ता की नियुक्ति" },
+        "detail": {
+          "en": "Under LSA Act S.13(1) and NALSA Reg. 7(2), the Authority reviews your Section 12 category / state income ceiling (or affidavit u/s 13(2)) and decides typically within 7 days.",
+          "hi": "धारा 13(1) एवं नालसा विनियम 7(2) के तहत प्राधिकरण आपकी श्रेणी/आय सीमा (या शपथ-पत्र) की जांच कर सामान्यतः 7 दिनों में निर्णय लेता है।"
+        }
+      },
+      {
+        "title": { "en": "Choose the right official step with assigned counsel", "hi": "नियुक्त अधिवक्ता के साथ सही आधिकारिक कदम तय करें" },
+        "detail": {
+          "en": "Ask whether a Revenue demarcation request, legal notice, pre-litigation mediation/Lok Adalat, or civil suit for possession/injunction is appropriate for your facts and timeline.",
+          "hi": "पूछें कि आपके मामले में राजस्व सीमांकन, कानूनी नोटिस, लोक अदालत/मध्यस्थता या दीवानी वाद (कब्जा बहाली/निषेधाज्ञा) में से कौन-सा कदम उपयुक्त है।"
+        }
+      }
+    ]
+  },
+  "family_maintenance": {
+    "firstOffice": {
+      "en": "District Legal Services Authority (DLSA) front office at the District / Family Court complex, or Women’s Help Desk / Protection Officer (for domestic violence).",
+      "hi": "जिला / पारिवारिक न्यायालय परिसर में DLSA फ्रंट ऑफिस, या महिला सहायता डेस्क / संरक्षण अधिकारी (घरेलू हिंसा के मामलों में)।"
+    },
+    "typicalForum": {
+      "en": "Family Court (BNSS S.144 maintenance / Family Courts Act 1984) or Magistrate Court (PWDVA 2005 S.12).",
+      "hi": "पारिवारिक न्यायालय (BNSS धारा 144 भरण-पोषण / पारिवारिक न्यायालय अधिनियम 1984) या मजिस्ट्रेट न्यायालय (PWDVA 2005 धारा 12)।"
+    },
+    "urgentNote": {
+      "en": "Women and children are covered under public category Section 12(c) regardless of income. In immediate safety emergencies, call 112 or Women Helpline 181.",
+      "hi": "महिलाएं और बच्चे आय की परवाह किए बिना धारा 12(ग) की सार्वजनिक श्रेणी में आते हैं। तत्काल सुरक्षा संकट में 112 या महिला हेल्पलाइन 181 पर कॉल करें।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Note a simple timeline & gather safe copies", "hi": "सरल घटनाक्रम लिखें और सुरक्षित प्रतियां रखें" },
+        "detail": {
+          "en": "Keep photo ID, address proof, marriage/family details, and basic expense notes if safely accessible.",
+          "hi": "सुरक्षित रूप से उपलब्ध होने पर फोटो पहचान पत्र, पता प्रमाण, विवाह/पारिवारिक विवरण और खर्च की सामान्य जानकारी रखें।"
+        }
+      },
+      {
+        "title": { "en": "File free legal aid application at DLSA / TLSC", "hi": "DLSA / TLSC में निःशुल्क विधिक सहायता आवेदन दें" },
+        "detail": {
+          "en": "Visit the front office, apply online at nalsa.gov.in, or call 15100. Ask for a Para-Legal Volunteer (PLV) if you need help writing the form.",
+          "hi": "फ्रंट ऑफिस जाएं, nalsa.gov.in पर ऑनलाइन आवेदन करें या 15100 पर कॉल करें। प्रपत्र भरने में PLV की मदद ले सकते हैं।"
+        }
+      },
+      {
+        "title": { "en": "Scrutiny & lawyer assignment (Reg. 7(2))", "hi": "जांच एवं अधिवक्ता नियुक्ति (विनियम 7(2))" },
+        "detail": {
+          "en": "The Authority verifies your application and appoints a free panel advocate — typically within 7 days of receipt.",
+          "hi": "प्राधिकरण आवेदन की जांच कर निःशुल्क पैनल अधिवक्ता नियुक्त करता है — सामान्यतः प्राप्ति के 7 दिनों के भीतर।"
+        }
+      },
+      {
+        "title": { "en": "Counselling, mediation, or formal filing", "hi": "परामर्श, मध्यस्थता या औपचारिक आवेदन" },
+        "detail": {
+          "en": "Family Courts often encourage counselling/settlement (S.9) alongside maintenance or protection applications.",
+          "hi": "पारिवारिक न्यायालय भरण-पोषण या संरक्षण आवेदन के साथ परामर्श/समझौते (धारा 9) का अवसर देते हैं।"
+        }
+      }
+    ]
+  },
+  "wages_work": {
+    "firstOffice": {
+      "en": "DLSA / TLSC front office and the local Labour Officer / Inspector-cum-Facilitator office.",
+      "hi": "DLSA / TLSC फ्रंट ऑफिस तथा स्थानीय श्रम अधिकारी / निरीक्षक-सह-सुगमकर्ता कार्यालय।"
+    },
+    "typicalForum": {
+      "en": "Authority under the Code on Wages, 2019 (S.45), Labour Court, or Pre-litigation Lok Adalat.",
+      "hi": "वेतन संहिता, 2019 (धारा 45) के अधीन प्राधिकरण, श्रम न्यायालय या प्री-लिटिगेशन लोक अदालत।"
+    },
+    "urgentNote": {
+      "en": "Industrial workmen are listed under Section 12(f). Even if you lack formal pay slips, keep work messages, bank entries, or witness notes ready to show the intake desk.",
+      "hi": "औद्योगिक कामगार धारा 12(च) में सूचीबद्ध हैं। औपचारिक वेतन पर्ची न होने पर भी काम के संदेश, बैंक प्रविष्टि या सहकर्मी विवरण साथ रखें।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Document dates, work done & pending amount", "hi": "तिथि, किए गए कार्य और बकाया राशि लिखें" },
+        "detail": {
+          "en": "Write down employer name, workplace address, dates worked, promised pay, and save any screenshots or bank credits.",
+          "hi": "नियोक्ता का नाम, कार्यस्थल पता, कार्य अवधि, तय वेतन लिखें और उपलब्ध स्क्रीनशॉट या बैंक प्रविष्टियां सहेजें।"
+        }
+      },
+      {
+        "title": { "en": "Approach DLSA / TLSC for free legal aid", "hi": "निःशुल्क सहायता हेतु DLSA / TLSC जाएं" },
+        "detail": {
+          "en": "Ask the intake desk whether you qualify under Section 12(f) (industrial workman) or Section 12(h) (state income limit).",
+          "hi": "सहायता डेस्क से पूछें कि क्या धारा 12(च) (कामगार) या धारा 12(ज) (राज्य आय सीमा) लागू होती है।"
+        }
+      },
+      {
+        "title": { "en": "Panel advocate review & written demand / notice", "hi": "पैनल अधिवक्ता समीक्षा एवं लिखित मांग / नोटिस" },
+        "detail": {
+          "en": "With assigned counsel, send a structured written request or raise a formal claim before the Labour authority.",
+          "hi": "नियुक्त अधिवक्ता के साथ लिखित मांग पत्र भेजें या श्रम प्राधिकरण के समक्ष दावा प्रस्तुत करने की प्रक्रिया समझें।"
+        }
+      },
+      {
+        "title": { "en": "Conciliation, Lok Adalat, or claim hearing", "hi": "सुलह, लोक अदालत या दावा सुनवाई" },
+        "detail": {
+          "en": "Many wage disputes settle quickly via conciliation or Lok Adalat; keep your acknowledgement slip safe.",
+          "hi": "कई वेतन विवाद सुलह या लोक अदालत में शीघ्र निपटते हैं; अपनी आवेदन पावती सुरक्षित रखें।"
+        }
+      }
+    ]
+  },
+  "housing_tenancy": {
+    "firstOffice": {
+      "en": "DLSA / TLSC front office in your district court complex (or Helpline 15100).",
+      "hi": "अपने जिले के न्यायालय परिसर में DLSA / TLSC फ्रंट ऑफिस (या हेल्पलाइन 15100)।"
+    },
+    "typicalForum": {
+      "en": "Rent Authority / Rent Controller (under applicable state rent law), Civil Court, or Lok Adalat.",
+      "hi": "किराया प्राधिकरण / नियंत्रक (लागू राज्य किराया कानून के तहत), दीवानी न्यायालय या लोक अदालत।"
+    },
+    "urgentNote": {
+      "en": "If there is forced lock-out or threat, contact local Police / 112 and preserve photos and receipts before approaching the DLSA desk.",
+      "hi": "जबरदस्ती तालाबंदी या धमकी होने पर स्थानीय पुलिस / 112 को सूचित करें और फोटो व रसीद सुरक्षित रखें।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Gather rent agreement & payment proof", "hi": "किरायानामा और भुगतान प्रमाण जुटाएं" },
+        "detail": {
+          "en": "Keep deposit transfer screenshots, rent receipts, WhatsApp messages, and any notices exchanged.",
+          "hi": "जमानत राशि ट्रांसफर स्क्रीनशॉट, किराया रसीद, संदेश और कोई भी लिखित नोटिस संभालकर रखें।"
+        }
+      },
+      {
+        "title": { "en": "Apply for free legal aid (offline / online)", "hi": "निःशुल्क विधिक सहायता हेतु आवेदन करें" },
+        "detail": {
+          "en": "Visit your DLSA/TLSC front office or apply online at nalsa.gov.in. Confirm your state's Section 12(h) income ceiling or category.",
+          "hi": "DLSA/TLSC फ्रंट ऑफिस जाएं या nalsa.gov.in पर आवेदन करें और राज्य आय सीमा की पुष्टि करें।"
+        }
+      },
+      {
+        "title": { "en": "Review notice & jurisdiction with assigned lawyer", "hi": "नियुक्त अधिवक्ता से नोटिस और क्षेत्राधिकार जांचें" },
+        "detail": {
+          "en": "Confirm whether your state has a dedicated Rent Authority or whether the matter belongs in Civil Court / mediation.",
+          "hi": "पुष्टि करें कि आपके राज्य में किराया प्राधिकरण है या मामला दीवानी न्यायालय/मध्यस्थता में जाएगा।"
+        }
+      },
+      {
+        "title": { "en": "Pre-litigation settlement or formal reply", "hi": "समझौता वार्ता या औपचारिक जवाब" },
+        "detail": {
+          "en": "Deposit refunds and handover disputes are frequently resolved faster through pre-litigation mediation or Lok Adalat.",
+          "hi": "जमानत राशि वापसी जैसे विवाद मध्यस्थता या लोक अदालत से जल्दी सुलझ सकते हैं।"
+        }
+      }
+    ]
+  },
+  "consumer_civil": {
+    "firstOffice": {
+      "en": "DLSA / TLSC front office, or National Consumer Helpline (1915) / District Consumer Commission for product/service issues.",
+      "hi": "DLSA / TLSC फ्रंट ऑफिस, या वस्तु/सेवा शिकायतों हेतु राष्ट्रीय उपभोक्ता हेल्पलाइन (1915) / जिला उपभोक्ता आयोग।"
+    },
+    "typicalForum": {
+      "en": "District Consumer Disputes Redressal Commission (CPA 2019 S.34–38), Permanent Lok Adalat (public utility services, S.22B), or Civil Court.",
+      "hi": "जिला उपभोक्ता विवाद प्रतितोष आयोग (CPA 2019 धारा 34–38), स्थायी लोक अदालत (जन-उपयोगी सेवाएं, धारा 22ख) या दीवानी न्यायालय।"
+    },
+    "urgentNote": {
+      "en": "Permanent Lok Adalats under LSA Act Section 22B handle public-utility disputes (power, water, transport, telecom, banking, insurance) at pre-litigation stage.",
+      "hi": "धारा 22ख के अंतर्गत स्थायी लोक अदालत बिजली, पानी, परिवहन, दूरसंचार और बीमा जैसी जन-उपयोगी सेवाओं के विवाद प्री-लिटिगेशन स्तर पर सुनती है।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Organize bills, warranties & complaint copies", "hi": "बिल, वारंटी और शिकायत प्रतियां व्यवस्थित करें" },
+        "detail": {
+          "en": "Save invoices, transaction receipts, customer-care tickets, emails, and photos of defects.",
+          "hi": "रसीद, लेनदेन विवरण, कस्टमर केयर टिकट, ईमेल और खराबी की तस्वीरें सुरक्षित रखें।"
+        }
+      },
+      {
+        "title": { "en": "Send a clear written complaint first", "hi": "पहले स्पष्ट लिखित शिकायत भेजें" },
+        "detail": {
+          "en": "Keep proof that you asked the provider/seller to fix the issue and noted their response (or lack of response).",
+          "hi": "इसका प्रमाण रखें कि आपने विक्रेता/सेवा प्रदाता को लिखित सूचना दी थी और क्या उत्तर मिला।"
+        }
+      },
+      {
+        "title": { "en": "Apply at DLSA / TLSC for free counsel", "hi": "निःशुल्क अधिवक्ता हेतु DLSA / TLSC में आवेदन दें" },
+        "detail": {
+          "en": "Ask whether your matter fits Permanent Lok Adalat (S.22B), Consumer Commission (e-Daakhil), or Civil Court.",
+          "hi": "पूछें कि मामला स्थायी लोक अदालत (धारा 22ख), उपभोक्ता आयोग या दीवानी न्यायालय में उपयुक्त है।"
+        }
+      },
+      {
+        "title": { "en": "File & track your acknowledgement number", "hi": "आवेदन दर्ज करें और संदर्भ संख्या संभालें" },
+        "detail": {
+          "en": "Keep copies of every submission and hearing date received from the authority or commission.",
+          "hi": "प्रत्येक आवेदन की प्रति और सुनवाई तिथि सुरक्षित रखें।"
+        }
+      }
+    ]
+  },
+  "criminal_custody": {
+    "firstOffice": {
+      "en": "Legal Aid Defense Counsel System (LADCS) office / DLSA front office in the District Court complex, or the Prison Legal Aid Clinic (if in custody).",
+      "hi": "जिला न्यायालय परिसर में विधिक सहायता बचाव अधिवक्ता (LADCS) कार्यालय / DLSA फ्रंट ऑफिस, या जेल विधिक सहायता क्लीनिक।"
+    },
+    "typicalForum": {
+      "en": "Magistrate / Sessions Court (BNSS S.341 legal aid to accused at State expense; LSA Act S.12(g) for persons in custody).",
+      "hi": "मजिस्ट्रेट / सत्र न्यायालय (BNSS धारा 341 राज्य व्यय पर विधिक सहायता; हिरासत में व्यक्तियों हेतु धारा 12(छ))।"
+    },
+    "urgentNote": {
+      "en": "Anyone in custody is explicitly listed under Section 12(g). Family members can call Helpline 15100 or visit the DLSA desk immediately.",
+      "hi": "अभिरक्षा में मौजूद कोई भी व्यक्ति धारा 12(छ) में स्पष्ट रूप से शामिल है। परिजन तुरंत हेल्पलाइन 15100 या DLSA डेस्क से संपर्क कर सकते हैं।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Note FIR, court name, or custody facility", "hi": "एफआईआर, न्यायालय या अभिरक्षा संस्थान नोट करें" },
+        "detail": {
+          "en": "Gather whatever basic details are known — FIR/case number, police station, next court date, or jail/home name.",
+          "hi": "जो भी सामान्य विवरण ज्ञात हो — एफआईआर/केस संख्या, थाना, अगली तारीख या जेल का नाम — वह लिख लें।"
+        }
+      },
+      {
+        "title": { "en": "Contact DLSA / LADCS immediately", "hi": "तुरंत DLSA / LADCS से संपर्क करें" },
+        "detail": {
+          "en": "Request urgent assignment of a Legal Aid Defense Counsel (no fee). In-custody applicants can request through jail authorities too.",
+          "hi": "तत्काल निःशुल्क बचाव अधिवक्ता की मांग करें। जेल में बंद आवेदक जेल प्रशासन के माध्यम से भी अनुरोध कर सकते हैं।"
+        }
+      },
+      {
+        "title": { "en": "Receive lawyer appointment letter", "hi": "अधिवक्ता नियुक्ति पत्र प्राप्त करें" },
+        "detail": {
+          "en": "The Authority issues an appointment copy to both the applicant/family and the assigned defense counsel.",
+          "hi": "प्राधिकरण आवेदक/परिजन और नियुक्त अधिवक्ता दोनों को नियुक्ति पत्र की प्रति जारी करता है।"
+        }
+      },
+      {
+        "title": { "en": "Coordinate bail, copies & defense steps", "hi": "जमानत, प्रतियां और बचाव प्रक्रिया समझें" },
+        "detail": {
+          "en": "Ask the assigned advocate about remand papers, certified copies (provided free under legal aid), and next court dates.",
+          "hi": "नियुक्त अधिवक्ता से रिमांड पत्र, प्रमाणित प्रतियां (निःशुल्क) और अगली सुनवाई तिथियों की जानकारी लें।"
+        }
+      }
+    ]
+  },
+  "other": {
+    "firstOffice": {
+      "en": "Nearest Taluk Legal Services Committee (TLSC), District Legal Services Authority (DLSA), or toll-free Helpline 15100.",
+      "hi": "निकटतम तालुक विधिक सेवा समिति (TLSC), जिला विधिक सेवा प्राधिकरण (DLSA) या टोल-फ्री हेल्पलाइन 15100।"
+    },
+    "typicalForum": {
+      "en": "Determined by the intake officer after reviewing the facts — may include advice, mediation, Lok Adalat, tribunal, or court.",
+      "hi": "तथ्यों की समीक्षा के बाद डेस्क अधिकारी तय करते हैं — परामर्श, मध्यस्थता, लोक अदालत, अधिकरण या न्यायालय।"
+    },
+    "urgentNote": {
+      "en": "You do not need to know the exact law or section number before asking for help. Start with a plain-language summary at the desk or on 15100.",
+      "hi": "मदद मांगने से पहले सटीक कानून या धारा जानना आवश्यक नहीं है। 15100 या सहायता डेस्क पर सरल भाषा में अपनी समस्या बताएं।"
+    },
+    "steps": [
+      {
+        "title": { "en": "Write a 5-line summary of what happened", "hi": "जो हुआ उसका 5-पंक्ति का संक्षिप्त विवरण लिखें" },
+        "detail": {
+          "en": "Include who is involved, what happened, key dates, and what help you are looking for.",
+          "hi": "कौन शामिल है, क्या हुआ, प्रमुख तिथियां क्या हैं और आप कैसी सहायता चाहते हैं — यह लिखें।"
+        }
+      },
+      {
+        "title": { "en": "Call 15100 or visit your local front office", "hi": "15100 पर कॉल करें या स्थानीय फ्रंट ऑफिस जाएं" },
+        "detail": {
+          "en": "You can apply free of charge offline, online on nalsa.gov.in, or orally with a Para-Legal Volunteer (PLV).",
+          "hi": "आप बिना किसी शुल्क के ऑफलाइन, nalsa.gov.in पर ऑनलाइन या PLV की मदद से मौखिक आवेदन दे सकते हैं।"
+        }
+      },
+      {
+        "title": { "en": "Official screening & guidance", "hi": "आधिकारिक जांच एवं मार्गदर्शन" },
+        "detail": {
+          "en": "The Authority checks Section 12 criteria / state income rules and lets you know the right next forum (typically within 7 days).",
+          "hi": "प्राधिकरण धारा 12 व राज्य आय नियम जांचकर सही अगला मंच बताता है (सामान्यतः 7 दिनों के भीतर)।"
+        }
+      }
+    ]
+  }
+}

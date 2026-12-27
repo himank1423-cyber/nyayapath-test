@@ -101,6 +101,35 @@
     }
   },
   "relatedActs": {
+    "cyber_fraud": [
+      {
+        "act": "Information Technology Act, 2000",
+        "section": "Sections 66C & 66D",
+        "title": "Identity theft & cheating by personation using computer resources"
+      },
+      {
+        "act": "National Cyber Crime Reporting",
+        "section": "Helpline 1930",
+        "title": "Immediate reporting portal: cybercrime.gov.in"
+      }
+    ],
+    "land_property": [
+      {
+        "act": "Specific Relief Act, 1963",
+        "section": "Sections 5, 6 & 38",
+        "title": "Recovery of specific immovable property, summary suit on dispossession & injunctions"
+      },
+      {
+        "act": "Transfer of Property Act, 1882",
+        "section": "Sections 54, 105 & 108",
+        "title": "Sale, lease definitions & rights/liabilities of parties"
+      },
+      {
+        "act": "Registration Act, 1908",
+        "section": "Sections 17 & 49",
+        "title": "Documents requiring compulsory registration & evidentiary effect"
+      }
+    ],
     "family_maintenance": [
       {
         "act": "Bharatiya Nagarik Suraksha Sanhita, 2023",

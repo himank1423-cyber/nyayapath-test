@@ -116,6 +116,30 @@
     }
   ],
   "situationExtras": {
+    "cyber_fraud": {
+      "id": "chk-cyber-proof",
+      "group": "case_papers",
+      "title": { "en": "1930 acknowledgement, transaction UTR/ID, screenshots & bank alert", "hi": "1930 शिकायत संख्या, UTR/लेनदेन ID, स्क्रीनशॉट व बैंक सूचना" },
+      "hint": {
+        "en": "Keep screenshots unedited with timestamps (IT Act, 2000 & cybercrime.gov.in reference).",
+        "hi": "तिथि व समय सहित बिना संपादित स्क्रीनशॉट सुरक्षित रखें (आईटी अधिनियम, 2000 संदर्भ)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
+    "land_property": {
+      "id": "chk-land-records",
+      "group": "case_papers",
+      "title": { "en": "Land records (Khasra/Khatauni), sale deed / patta, tax receipts, or boundary photos", "hi": "भूमि रिकॉर्ड (खसरा/खतौनी), विक्रय पत्र / पट्टा, लगान रसीद या सीमा की तस्वीरें" },
+      "hint": {
+        "en": "Helps verify possession and title history for TLSC/DLSA review (Specific Relief Act S.5–6 / Registration Act).",
+        "hi": "TLSC/DLSA समीक्षा हेतु कब्जे और स्वामित्व इतिहास समझने में सहायक (विशिष्ट अनुतोष अधिनियम धारा 5–6)।"
+      },
+      "checked": false,
+      "hidden": false,
+      "note": ""
+    },
     "family_maintenance": {
       "id": "chk-family-details",
       "group": "case_papers",

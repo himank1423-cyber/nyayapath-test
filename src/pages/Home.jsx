@@ -3,23 +3,41 @@ import { Link, useNavigate } from 'react-router-dom'
 import {
   ArrowRight,
   BookOpenCheck,
+  Briefcase,
   Check,
   CheckCircle2,
   ExternalLink,
   HardDrive,
+  HelpCircle,
+  Home as HomeIcon,
+  Landmark,
   Lock,
   Phone,
+  Shield,
   ShieldOff,
+  ShoppingBag,
+  Users,
   X,
 } from 'lucide-react'
 import demosData from '../data/demos.json'
+import pathwaysData from '../data/pathways.json'
 import statutes from '../data/statutes.json'
 import { i18n, tText } from '../data/i18n'
 import { StatusBadge } from '../components/StatusBadge'
 import courtroomBackdrop from '../assets/courtroom-backdrop.jpg'
 import heroCourthouse from '../assets/hero-courthouse-real.jpg'
 
-export function Home({ lang, onLoadDemo }) {
+const ISSUE_ICONS = {
+  Landmark,
+  Users,
+  Briefcase,
+  Home: HomeIcon,
+  ShoppingBag,
+  Shield,
+  HelpCircle,
+}
+
+export function Home({ lang, onLoadDemo, onSelectIssue }) {
   const t = i18n[lang]
   const navigate = useNavigate()
   const [activeFlowIdx, setActiveFlowIdx] = useState(0)
@@ -251,6 +269,52 @@ export function Home({ lang, onLoadDemo }) {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Quick Issue Selector — Simple scannable list for visitors in a hurry */}
+      <section className="bg-canvas border-b border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="space-y-1">
+              <p className="text-[0.74rem] font-semibold uppercase tracking-[0.08em] text-pink">
+                {lang === 'hi' ? 'जल्दी मार्गदर्शन पाएं' : 'Quick Issue Finder'}
+              </p>
+              <h2 className="font-serif text-[1.7rem] sm:text-[2rem] font-medium text-ink leading-tight">
+                {lang === 'hi' ? 'अपनी समस्या चुनें — सीधे प्रक्रिया जानें' : 'Pick your issue — see the steps'}
+              </h2>
+            </div>
+            <p className="text-[0.9rem] text-ink-muted max-w-sm">
+              {lang === 'hi'
+                ? 'सरल भाषा में समस्या चुनें और तुरंत आवेदन का तरीका, जिला संपर्क और संबंधित कानून देखें।'
+                : 'Choose the closest issue below to jump straight to official steps, local office contacts, and PIL info.'}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {pathwaysData.situations.map((item) => {
+              const Icon = ISSUE_ICONS[item.icon] || HelpCircle
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  id={`quick-issue-${item.id}`}
+                  onClick={() => {
+                    if (onSelectIssue) onSelectIssue(item.id)
+                    navigate('/eligibility')
+                  }}
+                  className="text-left group p-4 rounded-xl bg-surface border border-line hover:border-accent shadow-xs hover:shadow-editorial transition-all duration-200 flex flex-col gap-2.5 cursor-pointer"
+                >
+                  <span className="w-9 h-9 rounded-lg bg-accent-soft border border-accent-line flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-on-accent transition-colors">
+                    <Icon className="w-4.5 h-4.5" aria-hidden="true" />
+                  </span>
+                  <span className="font-semibold text-[0.9rem] text-ink leading-snug">
+                    {tText(item.label, lang)}
+                  </span>
+                </button>
+              )
+            })}
           </div>
         </div>
       </section>

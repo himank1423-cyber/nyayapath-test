@@ -68,6 +68,8 @@ export function Laws({ lang, onNotify }) {
   }
 
   const relatedGroups = [
+    { key: 'land_property', label: lang === 'hi' ? 'भूमि / संपत्ति अतिक्रमण' : 'Land & Property Disputes' },
+    { key: 'cyber_fraud', label: lang === 'hi' ? 'साइबर फ्रॉड / ऑनलाइन ठगी' : 'Cyber Fraud & Online Scams' },
     { key: 'family_maintenance', label: lang === 'hi' ? 'पारिवारिक / भरण-पोषण' : 'Family & Maintenance' },
     { key: 'wages_work', label: lang === 'hi' ? 'वेतन / कार्यस्थल' : 'Wages & Work' },
     { key: 'housing_tenancy', label: lang === 'hi' ? 'आवास / किरायेदारी' : 'Housing & Tenancy' },
