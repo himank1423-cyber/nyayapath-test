@@ -95,6 +95,65 @@ export function Footer({ lang }) {
           </div>
         </div>
 
+        <section aria-labelledby="feedback-title" className="py-7 border-b border-line">
+          <div className="max-w-3xl space-y-2">
+            <h3 id="feedback-title" className="font-serif text-[1.35rem] font-medium text-ink">
+              {t.footer.feedbackTitle}
+            </h3>
+            <p className="text-[0.88rem] text-ink-muted leading-relaxed">
+              {t.footer.feedbackIntro}
+            </p>
+            <form
+              className="pt-2 space-y-3"
+              onSubmit={(event) => {
+                event.preventDefault()
+                const formData = new FormData(event.currentTarget)
+                const kind = formData.get('feedbackType')
+                const message = formData.get('feedbackMessage')
+                const issueUrl = new URL('https://github.com/himank1423-cyber/NyayaPath-HLT-WEB-19/issues/new')
+                issueUrl.searchParams.set('title', `Website feedback: ${kind}`)
+                issueUrl.searchParams.set('body', `Feedback type: ${kind}\n\n${message}`)
+                window.location.assign(issueUrl.toString())
+              }}
+            >
+              <label htmlFor="feedback-type" className="block text-[0.85rem] font-semibold text-ink">
+                {t.footer.feedbackTypeLabel}
+              </label>
+              <select
+                id="feedback-type"
+                name="feedbackType"
+                className="w-full sm:max-w-sm min-h-[44px] px-3 rounded-xl bg-canvas border border-line text-ink"
+              >
+                <option value="Suggestion">{t.footer.feedbackSuggestion}</option>
+                <option value="Problem">{t.footer.feedbackProblem}</option>
+                <option value="Correction">{t.footer.feedbackCorrection}</option>
+                <option value="Other">{t.footer.feedbackOther}</option>
+              </select>
+              <label htmlFor="feedback-message" className="block text-[0.85rem] font-semibold text-ink">
+                {t.footer.feedbackMessageLabel}
+              </label>
+              <textarea
+                id="feedback-message"
+                name="feedbackMessage"
+                required
+                maxLength={5000}
+                rows={4}
+                placeholder={t.footer.feedbackPlaceholder}
+                className="w-full rounded-xl px-3.5 py-3 bg-canvas border border-line text-ink placeholder:text-ink-subtle"
+              />
+              <p className="text-[0.8rem] text-ink-subtle leading-relaxed">
+                {t.footer.feedbackPrivacy}
+              </p>
+              <button
+                type="submit"
+                className="min-h-[44px] px-5 rounded-xl bg-accent hover:bg-accent-hover text-on-accent text-[0.9rem] font-semibold transition-colors"
+              >
+                {t.footer.feedbackSubmit}
+              </button>
+            </form>
+          </div>
+        </section>
+
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[0.82rem] text-ink-subtle">
           <div className="inline-flex items-center gap-2 font-medium text-ink-muted">
             <ShieldCheck className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />

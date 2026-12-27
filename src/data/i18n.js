@@ -4,6 +4,7 @@ export const i18n = {
     noticeRibbon:
       'Navigation aid only — NyayaPath does not give legal advice or guarantee eligibility. Official Legal Services Authorities make all final decisions.',
     nav: {
+      home: 'Home',
       guide: 'Guide',
       districts: 'Districts',
       checklist: 'Checklist',
@@ -188,6 +189,12 @@ export const i18n = {
         'Try clearing your search or switching filters. You can also reach the national toll-free helpline 15100 or browse nalsa.gov.in directly.',
       resetFilters: 'Reset filters',
       showingCount: (n, total) => `Showing ${n} of ${total} entries`,
+      coverageTitle: 'Directory coverage',
+      coverageBody:
+        'This directory has 19 listings: national NALSA and helpline contacts, state authority listings for Madhya Pradesh, Delhi, Maharashtra, Karnataka, Kerala, Uttar Pradesh, Rajasthan, Haryana, Andhra Pradesh, Telangana, Himachal Pradesh, Meghalaya, Manipur, and Mizoram, two sample district entries for Bhopal and Indore, and a general Taluk Legal Services Committee lookup.',
+      coverageDetail:
+        'It is not a complete district-by-district directory. Each listing shows its own last-verified date; confirm local contacts, addresses, and hours before visiting. For districts not listed here, check NALSA’s directory or call 15100.',
+      coverageLink: 'Open NALSA directory',
       corpusNote: 'Authority tiers reflect LSA Act, 1987: SLSA (S.6), DLSA (S.9), and TLSC (S.11A).',
     },
     checklist: {
@@ -277,6 +284,17 @@ export const i18n = {
       cancel: 'Cancel',
     },
     footer: {
+      feedbackTitle: 'Share feedback',
+      feedbackIntro: 'Help improve NyayaPath. Your note opens as a draft GitHub issue; review it there and submit it when ready.',
+      feedbackTypeLabel: 'Feedback type',
+      feedbackSuggestion: 'Suggestion',
+      feedbackProblem: 'Problem',
+      feedbackCorrection: 'Correction',
+      feedbackOther: 'Other',
+      feedbackMessageLabel: 'Your feedback',
+      feedbackPlaceholder: 'Describe a suggestion, issue, or correction. Please do not include private case details.',
+      feedbackPrivacy: 'Your message is placed in a GitHub issue draft only after you continue. GitHub may ask you to sign in to submit it.',
+      feedbackSubmit: 'Continue to GitHub',
       colPortals: 'Official Portals',
       colLegal: 'Legal Basis & Corpus',
       colTeam: 'Team',
@@ -296,6 +314,7 @@ export const i18n = {
     noticeRibbon:
       'केवल नेविगेशन सहायता — न्यायपथ विधिक सलाह नहीं देता और न ही पात्रता की गारंटी देता है। अंतिम निर्णय आधिकारिक विधिक सेवा प्राधिकरणों का होता है।',
     nav: {
+      home: 'होम',
       guide: 'मार्गदर्शक',
       districts: 'जिले',
       checklist: 'सूची',
@@ -480,6 +499,12 @@ export const i18n = {
         'कृपया खोज शब्द या फ़िल्टर बदलकर देखें। आप टोल-फ्री हेल्पलाइन 15100 पर कॉल कर सकते हैं या nalsa.gov.in पर जा सकते हैं।',
       resetFilters: 'फ़िल्टर रीसेट करें',
       showingCount: (n, total) => `${total} में से ${n} प्रविष्टियां दिख रही हैं`,
+      coverageTitle: 'निर्देशिका में क्या शामिल है',
+      coverageBody:
+        'इस निर्देशिका में 19 प्रविष्टियां हैं: राष्ट्रीय NALSA और हेल्पलाइन संपर्क; मध्य प्रदेश, दिल्ली, महाराष्ट्र, कर्नाटक, केरल, उत्तर प्रदेश, राजस्थान, हरियाणा, आंध्र प्रदेश, तेलंगाना, हिमाचल प्रदेश, मेघालय, मणिपुर और मिजोरम के राज्य प्राधिकरण; भोपाल और इंदौर की दो नमूना जिला प्रविष्टियां; और तालुक विधिक सेवा समिति खोज के लिए एक सामान्य प्रविष्टि।',
+      coverageDetail:
+        'यह हर जिले की पूरी निर्देशिका नहीं है। हर प्रविष्टि पर उसकी अपनी अंतिम सत्यापन तिथि दी गई है; जाने से पहले स्थानीय संपर्क, पता और समय की पुष्टि करें। यहां सूचीबद्ध न होने वाले जिलों के लिए NALSA निर्देशिका देखें या 15100 पर कॉल करें।',
+      coverageLink: 'NALSA निर्देशिका खोलें',
       corpusNote: 'अधिनियम 1987 के स्तर: SLSA (धारा 6), DLSA (धारा 9), और TLSC (धारा 11क)।',
     },
     checklist: {
@@ -569,6 +594,17 @@ export const i18n = {
       cancel: 'रद्द करें',
     },
     footer: {
+      feedbackTitle: 'अपनी राय दें',
+      feedbackIntro: 'न्यायपथ को बेहतर बनाने में मदद करें। आपका संदेश GitHub पर एक ड्राफ्ट इश्यू के रूप में खुलेगा; वहां समीक्षा करके तैयार होने पर सबमिट करें।',
+      feedbackTypeLabel: 'राय का प्रकार',
+      feedbackSuggestion: 'सुझाव',
+      feedbackProblem: 'समस्या',
+      feedbackCorrection: 'सुधार',
+      feedbackOther: 'अन्य',
+      feedbackMessageLabel: 'आपकी राय',
+      feedbackPlaceholder: 'सुझाव, समस्या या सुधार लिखें। कृपया निजी मामले का विवरण शामिल न करें।',
+      feedbackPrivacy: 'आगे बढ़ने पर आपका संदेश GitHub इश्यू ड्राफ्ट में रखा जाएगा। सबमिट करने के लिए GitHub आपसे साइन इन करने को कह सकता है।',
+      feedbackSubmit: 'GitHub पर आगे बढ़ें',
       colPortals: 'आधिकारिक पोर्टल',
       colLegal: 'विधिक आधार व संग्रह',
       colTeam: 'टीम',

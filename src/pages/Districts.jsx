@@ -87,6 +87,30 @@ export function Districts({ lang, selectedDistrictId, onSelectDistrict }) {
         </p>
       </header>
 
+      {/* Coverage note: make the limits of the directory clear before visitors search. */}
+      <aside
+        aria-labelledby="district-coverage-title"
+        className="rounded-2xl bg-accent-soft border border-accent-line p-5 sm:p-6 space-y-2"
+      >
+        <h2 id="district-coverage-title" className="font-semibold text-ink text-[1rem]">
+          {t.districts.coverageTitle}
+        </h2>
+        <p className="text-[0.9rem] text-ink-muted leading-relaxed">
+          {t.districts.coverageBody}
+        </p>
+        <p className="text-[0.84rem] text-ink-muted leading-relaxed">
+          {t.districts.coverageDetail}{' '}
+          <a
+            href="https://nalsa.gov.in/directory/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-accent underline underline-offset-2"
+          >
+            {t.districts.coverageLink}
+          </a>
+        </p>
+      </aside>
+
       {/* Search & Filter Control Strip */}
       <div className="rounded-2xl bg-surface border border-line shadow-editorial p-4 sm:p-5 space-y-4">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3">

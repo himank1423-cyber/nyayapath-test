@@ -29,6 +29,7 @@ export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
   }, [drawerOpen])
 
   const links = [
+    { to: '/', label: t.nav.home },
     { to: '/eligibility', label: t.nav.guide },
     { to: '/districts', label: t.nav.districts },
     { to: '/checklist', label: t.nav.checklist },
@@ -53,6 +54,7 @@ export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
             <NavLink
               key={link.to}
               to={link.to}
+              end={link.to === '/'}
               className={({ isActive }) =>
                 `relative px-3.5 py-2 text-[0.94rem] whitespace-nowrap rounded-lg transition-colors duration-200 ${
                   isActive
@@ -179,6 +181,7 @@ export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
               <NavLink
                 key={link.to}
                 to={link.to}
+              end={link.to === '/'}
                 className={({ isActive }) =>
                   `flex items-center justify-between min-h-[48px] px-4 rounded-xl text-[1rem] transition-colors ${
                     isActive

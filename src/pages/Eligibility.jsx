@@ -199,6 +199,30 @@ export function Eligibility({
     statutes.relatedActs[answers.situation] || statutes.relatedActs.other
 
   const stateList = Array.from(new Set(districtsData.map((d) => d.state)))
+  const stateOffices = districtsData.filter((d) => d.state === answers.state)
+  const isGlobalScope = answers.state === 'National' || answers.state === 'All States'
+  const fallbackNationalOffices = isGlobalScope
+    ? []
+    : districtsData.filter((d) => d.state === 'National' || d.state === 'All States')
+  const visibleOfficeIds = new Set(
+    [...stateOffices, ...fallbackNationalOffices].map((d) => d.id),
+  )
+
+  const handleStateChange = (nextState) => {
+    onUpdateAnswer('state', nextState)
+    if (answers.districtId) {
+      const nextGlobal = nextState === 'National' || nextState === 'All States'
+      const nextAllowed = districtsData.some(
+        (d) =>
+          d.id === answers.districtId &&
+          (d.state === nextState ||
+            (!nextGlobal && (d.state === 'National' || d.state === 'All States'))),
+      )
+      if (!nextAllowed) {
+        onUpdateAnswer('districtId', '')
+      }
+    }
+  }
 
   const summaryItems = [
     {
@@ -458,7 +482,7 @@ export function Eligibility({
                     <select
                       id="elig-state"
                       value={answers.state}
-                      onChange={(e) => onUpdateAnswer('state', e.target.value)}
+                      onChange={(e) => handleStateChange(e.target.value)}
                       className="w-full min-h-[48px] px-3.5 rounded-xl bg-canvas border border-line text-ink text-[0.95rem]"
                     >
                       {stateList.map((st) => (
@@ -475,17 +499,45 @@ export function Eligibility({
                     </label>
                     <select
                       id="elig-district"
-                      value={answers.districtId}
+                      value={visibleOfficeIds.has(answers.districtId) ? answers.districtId : ''}
                       onChange={(e) => onUpdateAnswer('districtId', e.target.value)}
                       className="w-full min-h-[48px] px-3.5 rounded-xl bg-canvas border border-line text-ink text-[0.95rem]"
                     >
                       <option value="">{t.eligibility.steps.district.noneOption}</option>
-                      {districtsData.map((d) => (
-                        <option key={d.id} value={d.id}>
-                          {tText(d.name, lang)} ({d.level})
-                        </option>
-                      ))}
+                      {stateOffices.length > 0 && (
+                        <optgroup label={answers.state}>
+                          {stateOffices.map((d) => (
+                            <option key={d.id} value={d.id}>
+                              {tText(d.name, lang)} ({d.level})
+                            </option>
+                          ))}
+                        </optgroup>
+                      )}
+                      {fallbackNationalOffices.length > 0 && (
+                        <optgroup
+                          label={
+                            lang === 'hi'
+                              ? 'राष्ट्रीय हेल्पलाइन व सामान्य खोज'
+                              : 'National Helpline & Local Lookup'
+                          }
+                        >
+                          {fallbackNationalOffices.map((d) => (
+                            <option key={d.id} value={d.id}>
+                              {tText(d.name, lang)} ({d.level})
+                            </option>
+                          ))}
+                        </optgroup>
+                      )}
                     </select>
+                    <p className="text-[0.8rem] text-ink-subtle leading-relaxed">
+                      {lang === 'hi'
+                        ? isGlobalScope
+                          ? `${answers.state} के लिए ${stateOffices.length} कार्यालय दिखाए जा रहे हैं।`
+                          : `${answers.state} के लिए ${stateOffices.length} कार्यालय (और राष्ट्रीय हेल्पलाइन विकल्प) दिखाए जा रहे हैं।`
+                        : isGlobalScope
+                          ? `Showing ${stateOffices.length} option${stateOffices.length === 1 ? '' : 's'} for ${answers.state}.`
+                          : `Showing ${stateOffices.length} office${stateOffices.length === 1 ? '' : 's'} for ${answers.state} (plus national helpline & lookup options).`}
+                    </p>
                   </div>
                 </div>
               )}
