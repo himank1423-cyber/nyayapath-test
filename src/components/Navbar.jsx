@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
-import { Menu, Phone, X } from 'lucide-react'
+import { Menu, Moon, Phone, Sun, X } from 'lucide-react'
 import { BrandMark } from './BrandMark'
 import { i18n } from '../data/i18n'
 
-export function Navbar({ lang, setLang }) {
+export function Navbar({ lang, setLang, theme = 'dark', onToggleTheme }) {
+  const isLight = theme === 'light'
   const t = i18n[lang]
   const [drawerOpenPath, setDrawerOpenPath] = useState(null)
   const location = useLocation()
@@ -110,6 +111,21 @@ export function Navbar({ lang, setLang }) {
             </button>
           </div>
 
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            onClick={onToggleTheme}
+            aria-label={isLight ? 'Switch to dark mode' : 'Switch to bright mode'}
+            title={isLight ? 'Switch to dark mode (Charcoal & Coral)' : 'Switch to bright mode (Ivory & Navy)'}
+            className="w-9 h-9 inline-flex items-center justify-center rounded-full bg-surface border border-line hover:border-accent-line hover:bg-accent-soft text-ink transition-colors duration-200 cursor-pointer"
+          >
+            {isLight ? (
+              <Moon className="w-4 h-4 text-accent" aria-hidden="true" />
+            ) : (
+              <Sun className="w-4 h-4 text-accent" aria-hidden="true" />
+            )}
+          </button>
+
           <a
             href="tel:15100"
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border border-line hover:border-accent-line hover:bg-accent-soft text-ink text-[0.84rem] font-semibold tabular-nums transition-colors duration-200 whitespace-nowrap"
@@ -121,6 +137,19 @@ export function Navbar({ lang, setLang }) {
 
         {/* Mobile controls */}
         <div className="flex md:hidden items-center gap-2">
+          <button
+            type="button"
+            id="theme-toggle-mobile"
+            onClick={onToggleTheme}
+            aria-label={isLight ? 'Switch to dark mode' : 'Switch to bright mode'}
+            className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-full bg-canvas-alt border border-line text-ink cursor-pointer"
+          >
+            {isLight ? (
+              <Moon className="w-4 h-4 text-accent" aria-hidden="true" />
+            ) : (
+              <Sun className="w-4 h-4 text-accent" aria-hidden="true" />
+            )}
+          </button>
           <button
             type="button"
             id="lang-toggle-mobile"

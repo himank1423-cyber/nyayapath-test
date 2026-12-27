@@ -31,6 +31,7 @@ function AppShell() {
     activeDemo,
     status,
     setLang,
+    toggleTheme,
     updateAnswer,
     completeEligibilityCheck,
     selectDistrict,
@@ -71,7 +72,12 @@ function AppShell() {
       </a>
       <ScrollToTop />
       <GuardrailRibbon text={t.noticeRibbon} />
-      <Navbar lang={state.lang} setLang={setLang} />
+      <Navbar
+        lang={state.lang}
+        setLang={setLang}
+        theme={state.theme}
+        onToggleTheme={toggleTheme}
+      />
 
       <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
         <Routes>

@@ -78,6 +78,39 @@
   }
 }
 
+/* Light Mode — Warm Civic Palette from NyayaPath-HLT-WEB-19-main.zip */
+html[data-theme="light"] {
+  --color-canvas: #F7F5F0;
+  --color-canvas-alt: #ECE8DF;
+  --color-surface: #FFFFFF;
+  --color-line: #DDD7CB;
+  --color-line-strong: #C2BAA9;
+  --color-ink: #1F2933;
+  --color-ink-muted: #4A5968;
+  --color-ink-subtle: #5C6B79;
+  --color-accent: #173B66;
+  --color-accent-hover: #0F2947;
+  --color-accent-soft: #EBF4F3;
+  --color-accent-line: #B8D8D6;
+  --color-on-accent: #FFFFFF;
+  --color-pink: #287C78;
+  --color-pink-deep: #1D5E5B;
+  --color-caution: #B87914;
+  --color-caution-ink: #7A4B00;
+  --color-caution-soft: #FBF4E7;
+  --color-caution-line: #E8C98A;
+  --color-on-caution: #FFFFFF;
+  --shadow-card: 0 1px 2px rgba(23, 59, 102, 0.05), 0 8px 24px -12px rgba(23, 59, 102, 0.10);
+  --shadow-lift: 0 2px 6px rgba(23, 59, 102, 0.07), 0 16px 36px -14px rgba(23, 59, 102, 0.14);
+  --shadow-pill: 0 8px 28px -6px rgba(23, 59, 102, 0.18), 0 1px 3px rgba(23, 59, 102, 0.08);
+}
+
+html[data-theme="light"] .paper-surface {
+  background-color: var(--color-canvas);
+  background-image: radial-gradient(rgba(23, 59, 102, 0.032) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
 /* Unlayered Hindi overrides so Devanagari matras never overlap tight Tailwind leading-* utilities */
 html[data-lang="hi"] body {
   font-family: var(--font-devanagari);

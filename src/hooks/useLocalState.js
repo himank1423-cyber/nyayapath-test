@@ -14,6 +14,7 @@ function createInitialChecklist(situationId = null) {
 
 export const INITIAL_STATE = {
   lang: 'en',
+  theme: 'dark',
   answers: {
     situation: '',
     category: '',
@@ -88,8 +89,24 @@ export function useLocalState() {
     document.documentElement.setAttribute('lang', state.lang === 'hi' ? 'hi' : 'en')
   }, [state.lang])
 
+  useEffect(() => {
+    const activeTheme = state.theme === 'light' ? 'light' : 'dark'
+    document.documentElement.setAttribute('data-theme', activeTheme)
+    const metaTheme = document.querySelector('meta[name="theme-color"]')
+    if (metaTheme) {
+      metaTheme.setAttribute('content', activeTheme === 'light' ? '#173B66' : '#222B30')
+    }
+  }, [state.theme])
+
   const setLang = useCallback((lang) => {
     setState((prev) => ({ ...prev, lang }))
+  }, [])
+
+  const toggleTheme = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      theme: prev.theme === 'light' ? 'dark' : 'light',
+    }))
   }, [])
 
   const updateAnswer = useCallback((field, value) => {
@@ -243,6 +260,7 @@ export function useLocalState() {
     setState((prev) => ({
       ...INITIAL_STATE,
       lang: prev.lang,
+      theme: prev.theme,
       checklist: createInitialChecklist(),
     }))
   }, [])
@@ -256,6 +274,7 @@ export function useLocalState() {
     setState((prev) => ({
       ...INITIAL_STATE,
       lang: prev.lang,
+      theme: prev.theme,
       checklist: createInitialChecklist(),
     }))
   }, [])
@@ -268,6 +287,7 @@ export function useLocalState() {
     activeDemo,
     status,
     setLang,
+    toggleTheme,
     updateAnswer,
     completeEligibilityCheck,
     selectDistrict,
