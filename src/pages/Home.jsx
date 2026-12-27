@@ -16,6 +16,8 @@ import demosData from '../data/demos.json'
 import statutes from '../data/statutes.json'
 import { i18n, tText } from '../data/i18n'
 import { StatusBadge } from '../components/StatusBadge'
+import courtroomBackdrop from '../assets/courtroom-backdrop.jpg'
+import heroCourthouse from '../assets/hero-courthouse-real.jpg'
 
 export function Home({ lang, onLoadDemo }) {
   const t = i18n[lang]
@@ -29,9 +31,19 @@ export function Home({ lang, onLoadDemo }) {
 
   return (
     <div className="animate-view-enter">
-      {/* Band 1 — Asymmetric Editorial Hero */}
-      <section className="paper-surface border-b border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      {/* Band 1 — Asymmetric Editorial Hero with Subtle Courtroom Interior Backdrop */}
+      <section className="relative overflow-hidden border-b border-line">
+        <img
+          src={courtroomBackdrop}
+          alt=""
+          aria-hidden="true"
+          className="no-print absolute inset-0 w-full h-full object-cover object-center scale-[1.01] select-none pointer-events-none"
+        />
+        <div
+          aria-hidden="true"
+          className="no-print absolute inset-0 courtroom-scrim pointer-events-none"
+        />
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
             {/* Left column (58%) */}
             <div className="lg:col-span-7 space-y-6">
@@ -247,9 +259,20 @@ export function Home({ lang, onLoadDemo }) {
         </div>
       </section>
 
-      {/* Band 4 — Interactive 4-Step Flow Strip */}
-      <section className="bg-canvas-alt border-t border-b border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
+      {/* Band 4 — Interactive 4-Step Flow Strip with Subtle Courthouse Backdrop */}
+      <section className="relative overflow-hidden bg-canvas-alt border-t border-b border-line">
+        <img
+          src={heroCourthouse}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="no-print absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
+        />
+        <div
+          aria-hidden="true"
+          className="no-print absolute inset-0 courthouse-band-scrim pointer-events-none"
+        />
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
           <h2 className="font-serif text-[1.75rem] sm:text-[2.1rem] font-medium text-ink mb-8">
             {t.home.flowHeading}
           </h2>

@@ -13,6 +13,7 @@ import {
 import lsaFull from '../data/lsaFull.json'
 import statutes from '../data/statutes.json'
 import { i18n } from '../data/i18n'
+import supremeCourtGrounds from '../assets/supreme-court-grounds-real.jpg'
 
 const KEY_SECTIONS = new Set(['2', '6', '9', '11A', '12', '13', '19', '21', '22B'])
 
@@ -105,9 +106,20 @@ export function Laws({ lang, onNotify }) {
       </header>
 
       {/* Constitution Article 39A Anchor Card */}
-      <section className="rounded-2xl bg-surface border border-line shadow-editorial overflow-hidden">
-        <div className="h-1 bg-accent" aria-hidden="true" />
-        <div className="p-6 sm:p-8 space-y-3">
+      <section className="relative rounded-2xl bg-surface border border-line shadow-editorial overflow-hidden">
+        <img
+          src={supremeCourtGrounds}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="no-print absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
+        />
+        <div
+          aria-hidden="true"
+          className="no-print absolute inset-0 article-card-scrim pointer-events-none"
+        />
+        <div className="relative h-1 bg-accent" aria-hidden="true" />
+        <div className="relative p-6 sm:p-8 space-y-3">
           <p className="text-[0.76rem] font-semibold uppercase tracking-[0.08em] text-accent">
             {statutes.constitution.part} · {statutes.constitution.article}
           </p>

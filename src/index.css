@@ -163,6 +163,61 @@ html[data-lang="hi"] .leading-snug {
   background-size: 24px 24px;
 }
 
+/* Theme-aware architectural photo scrims (keep typography WCAG AA+ in both modes) */
+.courtroom-scrim {
+  background: linear-gradient(
+    95deg,
+    rgba(26, 33, 37, 0.90) 0%,
+    rgba(34, 43, 48, 0.80) 48%,
+    rgba(34, 43, 48, 0.62) 100%
+  );
+}
+
+html[data-theme="light"] .courtroom-scrim {
+  background: linear-gradient(
+    95deg,
+    rgba(247, 245, 240, 0.93) 0%,
+    rgba(247, 245, 240, 0.82) 50%,
+    rgba(236, 232, 223, 0.64) 100%
+  );
+}
+
+.courthouse-band-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(26, 33, 37, 0.88) 0%,
+    rgba(26, 33, 37, 0.82) 50%,
+    rgba(26, 33, 37, 0.90) 100%
+  );
+}
+
+html[data-theme="light"] .courthouse-band-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(236, 232, 223, 0.90) 0%,
+    rgba(247, 245, 240, 0.84) 50%,
+    rgba(236, 232, 223, 0.92) 100%
+  );
+}
+
+.article-card-scrim {
+  background: linear-gradient(
+    95deg,
+    rgba(26, 33, 37, 0.93) 0%,
+    rgba(43, 54, 60, 0.86) 60%,
+    rgba(43, 54, 60, 0.68) 100%
+  );
+}
+
+html[data-theme="light"] .article-card-scrim {
+  background: linear-gradient(
+    95deg,
+    rgba(255, 255, 255, 0.94) 0%,
+    rgba(247, 245, 240, 0.88) 60%,
+    rgba(236, 232, 223, 0.72) 100%
+  );
+}
+
 /* View & Step transitions */
 @keyframes fadeSlideUp {
   from {
